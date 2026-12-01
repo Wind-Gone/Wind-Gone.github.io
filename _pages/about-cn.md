@@ -34,7 +34,7 @@ redirect_from:
 我的研究方向主要包括数据库内核技术，特别是混合事务与分析型数据库系统优化和数据库系统评测。
 我现在也热衷于寻求Agentic数据库系统（包括记忆体设计，语义查询优化等）和LLM Infra的探索，欢迎多多交流合作。
 
-我维护了一系列精选的论文列表，涵盖OLAP [![](https://img.shields.io/github/stars/Wind-Gone/awesome-olap-paper?style=social&label=Code+Stars)](https://github.com/Wind-Gone/OLAP-Paper)，AI4DB[![](https://img.shields.io/github/stars/Wind-Gone/awesome-ai4db-paper?style=social&label=Code+Stars)](https://github.com/Wind-Gone/Ai4DB-Paper)，以及来自谷歌、亚马逊、阿里巴巴和华为等科技巨头的最新行业实践[![](https://img.shields.io/github/stars/Wind-Gone/awesome-dbgiant-Industry-paper?style=social&label=Code+Stars)](https://github.com/Wind-Gone/awesome-dbgiant-Industry-paper)，旨在帮助感兴趣的朋友们了解这些领域的最新进展。
+我维护了一系列精选的论文列表，涵盖**[OLAP](/papers/?repo=olap)**，**[AI4DB](/papers/?repo=ai4db)**，以及来自谷歌、亚马逊、阿里巴巴和华为等科技巨头的**[最新行业实践](/papers/?repo=industry)**，旨在帮助感兴趣的朋友们了解这些领域的最新进展。
 
 业余爱好是偶尔打打羽毛球🏸, 篮球🏀, 写写书法🖊，唱歌🎤和弹琴🎹.
 

@@ -34,7 +34,7 @@ I am a Fifth-Year PhD student advised by Prof. [Rong Zhang](https://dblp.org/pid
 
 My research focuses on database kernel technology, especially for HTAP Database Systems Optimization and Database Benchmarking. I am actively exploring directions in Agentic Database (including agent memory and semantic query optimization) and LLM infrastructure, and I would very much welcome opportunities for discussion and collaboration.
 
-I maintain curated paper lists for OLAP [![](https://img.shields.io/github/stars/Wind-Gone/awesome-olap-paper?style=social&label=Code+Stars)](https://github.com/Wind-Gone/OLAP-Paper) , AI4DB [![](https://img.shields.io/github/stars/Wind-Gone/awesome-ai4db-paper?style=social&label=Code+Stars)](https://github.com/Wind-Gone/Ai4DB-Paper) and cutting-edge industry practices [![](https://img.shields.io/github/stars/Wind-Gone/awesome-dbgiant-Industry-paper?style=social&label=Code+Stars)](https://github.com/Wind-Gone/awesome-dbgiant-Industry-paper) from leading tech giants such as Google, Amazon, Alibaba, and Huawei. These resources aim to keep researchers and practitioners up to date with the latest advancements in these fields.
+I maintain curated, searchable paper lists for **[OLAP](/papers/?repo=olap)**, **[AI4DB](/papers/?repo=ai4db)** and **[cutting-edge industry practices](/papers/?repo=industry)** from leading tech giants such as Google, Amazon, Alibaba, and Huawei. These resources aim to keep researchers and practitioners up to date with the latest advancements in these fields.
 
 I love badminton🏸, basketball🏀, calligraphy🖊, singing🎤 and piano🎹 in my spare time.
 

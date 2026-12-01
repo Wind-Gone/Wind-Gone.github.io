@@ -1,20 +1,24 @@
 # main links links
+# 保持原来的「英文 (中文)」格式，只加图标
 main:
-  - title: "Translate-CN (中文版)"
+  - title: "🌏 Translate-CN (中文版)"
     url: /about-cn/
-            
-  - title: "Blog Posts (博客日记)"
+
+  - title: "✍️ Blog Posts (博客日记)"
     url: /year-archive/
+
+  - title: "📚 Papers (论文列表)"
+    url: /papers/
 
   # - title: "Publications"
   #   url: /publications/
 
   # - title: "Talks"
-  #   url: /talks/    
+  #   url: /talks/
 
   # - title: "Teaching"
-  #   url: /teaching/    
-    
+  #   url: /teaching/
+
   # - title: "Portfolio"
   #   url: /portfolio/
 

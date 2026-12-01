@@ -1,0 +1,42 @@
+name: Sync paper lists
+
+# 每天抓一次三个 awesome-*-paper 仓库的 README，解析成站内索引
+# (assets/data/papers.json)，/papers/ 页面直接读这份文件渲染，
+# 所以论文列表更新后无需手动改站点内容。
+
+on:
+  schedule:
+    - cron: "23 3 * * *" # 每天 UTC 03:23（北京时间 11:23）
+  workflow_dispatch: # 支持手动触发
+  push: # 脚本本身更新时顺带跑一次
+    paths:
+      - "scripts/fetch_papers.py"
+      - ".github/workflows/papers-sync.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: papers-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch and parse READMEs
+        run: python3 scripts/fetch_papers.py
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/data/papers.json
+          if git diff --staged --quiet; then
+            echo "论文列表无变化"
+          else
+            git commit -m "chore: sync paper lists"
+            git push
+          fi
