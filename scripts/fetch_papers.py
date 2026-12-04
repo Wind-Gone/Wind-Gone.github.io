@@ -39,8 +39,14 @@ REPOS = [
 
 HEADING_RE = re.compile(r"^(#{1,6})\s+(.*)$")
 ITEM_PREFIX_RE = re.compile(r"^\s*(?:\d+\.|[-*+])\s+(?=\[)")
-VENUE_RE = re.compile(r"\[\s*([A-Za-z][A-Za-z&.\s]*?)\s*'?(\d{2,4})\s*\]")
-CODE_RE = re.compile(r"(https?://github\.com/[^\s)\]]+)")
+# 会议标签可能有多种写法：
+#   [VLDB 25] / [SOSP 2024] / [VLDB 25 Tutorial] / [SIGMOD 23 Best Paper]
+#   [OOPSLA2 2024] / [ESEC/FSE 21] / [[VLDB](url) 25]
+VENUE_LINKED_RE = re.compile(
+    r"\[\s*\[([^\]]+)\]\([^)]*\)\s*(\d{2,4})\s*\]"
+)
+VENUE_GENERIC_RE = re.compile(r"\[\s*([^\[\]]{1,100}?)\s*\]")
+YEAR_ANY_RE = re.compile(r"\b(20\d{2}|\d{2})\b")
 TABLE_LINK_RE = re.compile(r"\[\s*([^\]]+?)\s*\]\(\s*([^)]+?)\s*\)")
 DATE_RE = re.compile(r"^\d{4}\.\d{1,2}\.\d{1,2}$")
 PPT_BASE = "https://github.com/DBHammer/PaperDiscussion/blob/main/"
@@ -193,9 +199,28 @@ def parse_markdown(md):
             continue  # 目录锚点
 
         venues = []
-        for vm in VENUE_RE.finditer(tail):
+        year_hint = 0
+        linked = list(VENUE_LINKED_RE.finditer(tail))
+        for vm in linked:
             venue = normalize_venue(vm.group(1))
             venues.append("%s %s" % (venue, vm.group(2)))
+
+        linked_spans = [m.span() for m in linked]
+        for vm in VENUE_GENERIC_RE.finditer(tail):
+            if any(a <= vm.start() < b for a, b in linked_spans):
+                continue
+            content = clean_text(vm.group(1))
+            ym = YEAR_ANY_RE.search(content)
+            if not ym:
+                continue
+            year = ym.group(1)
+            venue = clean_text(content[: ym.start()]).strip(" ,;:·|-")
+            if not venue:
+                if not year_hint:
+                    year_hint = int(year) + (2000 if len(year) == 2 else 0)
+                continue
+            venue = re.sub(r"^(the|in|at)\s+", "", venue, flags=re.I)
+            venues.append("%s %s" % (venue, year))
 
         alias = ""
         for am in re.finditer(r"\(([^()]{1,60})\)", tail):
@@ -204,19 +229,13 @@ def parse_markdown(md):
                 alias = cand
                 break
 
-        code = ""
-        cm = CODE_RE.search(tail)
-        if cm:
-            code = cm.group(1).rstrip(".,")
-
         stack[-1]["items"].append(
             {
                 "title": title,
                 "url": url,
                 "venues": venues,
-                "year": year_of(venues),
+                "year": year_of(venues) or year_hint,
                 "alias": alias,
-                "code": code,
             }
         )
 
@@ -292,7 +311,6 @@ def parse_table(md):
                 "venues": venues,
                 "year": year,
                 "alias": date,
-                "code": "",
                 "links": [{"label": "PDF", "url": links["pdf"]}] if "pdf" in links else [],
                 # 宣讲人姓名默认不展示，前端可用 SHOW_PRESENTER 开关恢复
                 "presenter": presenter,

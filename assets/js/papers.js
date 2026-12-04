@@ -247,11 +247,6 @@
         (SHOW_PRESENTER && it.presenter
           ? '<span class="pp__presenter">' + escapeHtml(it.presenter) + "</span>"
           : "") +
-        (it.code
-          ? '<a class="pp__code" href="' +
-            escapeHtml(it.code) +
-            '" target="_blank" rel="noopener" title="Code">code</a>'
-          : "");
 
       ol.appendChild(li);
     });
