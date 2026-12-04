@@ -2645,7 +2645,7 @@ html[data-theme="dark"] #wg-toc {
   }
 }
 
-@media screen and (max-width: 1279px) {
+@media screen and (max-width: 1023px) {
   #wg-toc {
     display: none;
   }
@@ -2799,7 +2799,7 @@ html[data-theme="dark"] #wg-toc {
   color: var(--wg-accent);
 }
 
-@media screen and (max-width: 1279px) {
+@media screen and (max-width: 1023px) {
   #wg-toc-reopen {
     display: none;
   }
