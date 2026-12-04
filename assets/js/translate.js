@@ -50,8 +50,14 @@
     return document.querySelector(".page__content") || document.querySelector(".archive");
   }
 
+  function normalizedPath() {
+    /* GitHub Pages 在 / 与 // 下都能返回首页，统一成单个 / */
+    return (location.pathname || "/").replace(/\/+/g, "/");
+  }
+
   function isHome() {
-    return HOME_PATHS.indexOf(location.pathname) !== -1;
+    var path = normalizedPath();
+    return path === "/" || HOME_PATHS.indexOf(path) !== -1;
   }
 
   function isPapers() {
@@ -60,7 +66,7 @@
 
   function detectDefaultLang() {
     if (isHome()) return "en";
-    if (/^\/posts\//.test(location.pathname) || /about-cn/.test(location.pathname)) {
+    if (/^\/posts\//.test(normalizedPath()) || /about-cn/.test(normalizedPath())) {
       return "zh";
     }
     var text = root ? root.textContent.slice(0, 4000) : "";

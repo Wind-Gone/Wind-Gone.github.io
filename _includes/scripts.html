@@ -1,10 +1,16 @@
-<script src="{{ base_path }}/assets/js/main.min.js"></script>
-<script src="{{ base_path }}/assets/js/home.js" defer></script>
-<script src="{{ base_path }}/assets/js/visitor-map.js" defer></script>
-<script src="{{ base_path }}/assets/js/papers.js" defer></script>
-<script src="{{ base_path }}/assets/js/discussions.js" defer></script>
-<script src="{{ base_path }}/assets/js/dbhammer-ppt.js" defer></script>
-<script src="{{ base_path }}/assets/js/translate.js" defer></script>
+<script src="{{ site.baseurl }}/assets/js/main.min.js"></script>
+<script src="{{ site.baseurl }}/assets/js/home.js" defer></script>
+
+{% if page.url == '/' or page.url contains '/about-cn' %}
+<script src="{{ site.baseurl }}/assets/js/visitor-map.js" defer></script>
+{% endif %}
+
+{% if page.url contains '/papers' %}
+<script src="{{ site.baseurl }}/assets/js/papers.js" defer></script>
+<script src="{{ site.baseurl }}/assets/js/discussions.js" defer></script>
+{% endif %}
+
+<script src="{{ site.baseurl }}/assets/js/translate.js" defer></script>
 
 <!-- MathJax 按需加载：只有页面里真的出现公式时才拉取（优先国内可访问的 npmmirror） -->
 <script>
