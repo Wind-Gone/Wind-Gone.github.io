@@ -238,11 +238,6 @@ I love badminton🏸, basketball🏀, calligraphy🖊, singing🎤 and piano🎹
 ======
 - Program Committee Member, ACM International Conference on Web Search and Data Mining (WSDM 2027, CCF-B)
 
-📑 Group Discussion
-======
-
-DBHammer lab's weekly paper discussion slides (synced every week) are now browsable in [Paper Lists → Group Discussion](/papers/#discussions).
-
 🪐 Kind Visitors
 ======
 

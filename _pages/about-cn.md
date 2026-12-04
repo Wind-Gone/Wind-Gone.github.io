@@ -239,11 +239,6 @@ redirect_from:
 ======
 - ACM 国际网络搜索与数据挖掘大会（WSDM 2027，CCF-B）程序委员会委员
 
-📑 组会分享
-======
-
-DBHammer 实验室组会 PPT（每周自动更新）已整理到[论文列表 → 组会分享](/papers/#discussions)。
-
 
 🪐 亲爱的游客
 ======
