@@ -94,7 +94,9 @@
 
         function iconLink(label, url, icon) {
           return (
-            '<a class="pp__code" href="' +
+            '<a class="pp__code pp__link--' +
+            (String(label).toUpperCase().indexOf("PPT") >= 0 ? "ppt" : "pdf") +
+            '" href="' +
             esc(url) +
             '" target="_blank" rel="noopener" title="' +
             esc(label) +

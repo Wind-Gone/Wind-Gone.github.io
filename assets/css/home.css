@@ -1711,6 +1711,41 @@ html[data-theme="dark"] .page__footer {
   font-variant-numeric: tabular-nums;
 }
 
+/* PDF / PPT 链接图标：红 / 橘 */
+.pp__link--pdf,
+a.pp__link--pdf,
+.pp__code.pp__link--pdf {
+  color: #d92d20;
+}
+
+.pp__link--ppt,
+a.pp__link--ppt,
+.pp__code.pp__link--ppt {
+  color: #e07b00;
+}
+
+.pp__link--pdf i,
+.pp__link--ppt i {
+  font-size: 1em;
+}
+
+.pp__link--pdf:hover,
+.pp__link--ppt:hover {
+  filter: brightness(0.9);
+}
+
+html[data-theme="dark"] .pp__link--pdf,
+html[data-theme="dark"] a.pp__link--pdf,
+html[data-theme="dark"] .pp__code.pp__link--pdf {
+  color: #ff8a80;
+}
+
+html[data-theme="dark"] .pp__link--ppt,
+html[data-theme="dark"] a.pp__link--ppt,
+html[data-theme="dark"] .pp__code.pp__link--ppt {
+  color: #ffb74d;
+}
+
 /* 组会分享：保留 README 的原始表格结构 */
 .pp-disc__table-wrap {
   overflow-x: auto;

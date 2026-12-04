@@ -236,7 +236,9 @@
         (it.links || [])
           .map(function (l) {
             return (
-              '<a class="pp__link" href="' +
+              '<a class="pp__link pp__link--' +
+              (String(l.label).toLowerCase().indexOf("ppt") >= 0 ? "ppt" : "pdf") +
+              '" href="' +
               escapeHtml(l.url) +
               '" target="_blank" rel="noopener">' +
               escapeHtml(l.label) +
@@ -246,7 +248,7 @@
           .join("") +
         (SHOW_PRESENTER && it.presenter
           ? '<span class="pp__presenter">' + escapeHtml(it.presenter) + "</span>"
-          : "") +
+          : "");
 
       ol.appendChild(li);
     });

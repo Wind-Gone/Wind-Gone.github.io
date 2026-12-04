@@ -55,9 +55,8 @@ SKIP_SECTIONS = {"table of content", "table of contents", "contributing", "ackno
 
 # 渲染层的会议词表映射：统一别名与会议本身，保留年份不动
 VENUE_CANON = {
-    "PVLDB": "VLDB",
-    "VLDBJ": "VLDB",
-    "VLDB JOURNAL": "VLDB",
+    "PVLDB": "VLDB",          # PVLDB 是 VLDB 会议论文集，统一为 VLDB
+    "VLDB JOURNAL": "VLDBJ",  # 期刊保留独立名称
     "SIGMOD INDUSTRY": "SIGMOD",
     "SIGMOD INDUSTRIAL": "SIGMOD",
     "SIGMOD RECORD": "SIGMOD",
@@ -77,12 +76,25 @@ def normalize_venue(name):
     """词表映射 + 正则去后缀，返回站内统一的会议名。"""
     v = re.sub(r"\s+", " ", (name or "")).strip()
     v = VENUE_SUFFIX_RE.sub("", v).strip()
-    return VENUE_CANON.get(v.upper(), v)
+    canon = VENUE_CANON.get(v.upper())
+    if canon:
+        return canon
+    # 短缩写统一大写（Sigmod → SIGMOD, vldb → VLDB）
+    if len(v) <= 12 and re.fullmatch(r"[A-Za-z0-9/&. ]+", v):
+        return v.upper()
+    return v
+
+
+TITLE_TAG_RE = re.compile(
+    r"\s*\[(?:Experiments & Analysis|Data-Intensive & Data Science Application)\]",
+    re.I,
+)
 
 
 def clean_text(text):
-    """去掉 **粗体** / `代码` / *斜体* 等 markdown 标记"""
+    """去掉 **粗体** / `代码` / *斜体* / 专题 tag 等 markdown 标记"""
     t = re.sub(r"\*\*|__|(?<!\w)\*(?!\s)|\*(?!\w)|`", "", text or "")
+    t = TITLE_TAG_RE.sub("", t)
     return re.sub(r"\s+", " ", t).strip()
 
 
@@ -220,7 +232,7 @@ def parse_markdown(md):
                     year_hint = int(year) + (2000 if len(year) == 2 else 0)
                 continue
             venue = re.sub(r"^(the|in|at)\s+", "", venue, flags=re.I)
-            venues.append("%s %s" % (venue, year))
+            venues.append("%s %s" % (normalize_venue(venue), year))
 
         alias = ""
         for am in re.finditer(r"\(([^()]{1,60})\)", tail):
@@ -302,8 +314,7 @@ def parse_table(md):
             root["children"].append(node)
 
         paper_year = paper_year.strip()
-        venue = normalize_venue(venue)
-        venues = ["%s %s" % (venue, paper_year)] if venue else []
+        venues = ["%s %s" % (normalize_venue(venue), paper_year)] if venue else []
         node["items"].append(
             {
                 "title": title,
