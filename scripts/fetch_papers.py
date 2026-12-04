@@ -57,6 +57,7 @@ SKIP_SECTIONS = {"table of content", "table of contents", "contributing", "ackno
 VENUE_CANON = {
     "PVLDB": "VLDB",          # PVLDB 是 VLDB 会议论文集，统一为 VLDB
     "VLDB JOURNAL": "VLDBJ",  # 期刊保留独立名称
+    "SGIMOD": "SIGMOD",  # 原文拼写错误
     "SIGMOD INDUSTRY": "SIGMOD",
     "SIGMOD INDUSTRIAL": "SIGMOD",
     "SIGMOD RECORD": "SIGMOD",

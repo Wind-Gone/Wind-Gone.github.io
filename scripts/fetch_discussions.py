@@ -13,6 +13,10 @@ import urllib.request
 from datetime import datetime, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from fetch_papers import normalize_venue  # noqa: E402
 OUT = os.path.join(ROOT, "assets", "data", "discussions.json")
 REPO = "https://github.com/DBHammer/PaperDiscussion"
 RAW = "https://raw.githubusercontent.com/DBHammer/PaperDiscussion/main/README.md"
@@ -73,7 +77,7 @@ def parse_table(md):
 
         date = cells[0].strip()
         title = clean(cells[1])
-        venue = clean(cells[2]) if len(cells) > 2 else ""
+        venue = normalize_venue(clean(cells[2])) if len(cells) > 2 else ""
         year_text = clean(cells[3]) if len(cells) > 3 else ""
 
         if not re.match(r"^\d{4}[./-]\d{1,2}[./-]\d{1,2}$", date):
@@ -93,7 +97,8 @@ def parse_table(md):
         m = re.search(r"(20\d{2})", year_text)
         year = int(m.group(1)) if m else 0
 
-        venue_full = ("%s %s" % (venue, year)).strip() if venue and year else venue
+        # 与论文列表保持同一格式：两位年份
+        venue_full = ("%s %02d" % (venue, year % 100)).strip() if venue and year else venue
 
         rows.append(
             {
