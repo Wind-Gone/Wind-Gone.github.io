@@ -216,6 +216,15 @@
     });
   }
 
+  /* ---------------------------------------------- 页脚高度 → CSS 变量（防遮挡） */
+
+  function syncFooterHeight() {
+    var footer = document.querySelector(".page__footer");
+    if (!footer) return;
+    var h = Math.round(footer.getBoundingClientRect().height);
+    if (h > 0) root.style.setProperty("--wg-footer-h", h + "px");
+  }
+
   /* -------------------------------------------------- 顶栏高度 → CSS 变量 */
 
   function syncMastheadHeight() {
@@ -304,15 +313,307 @@
     });
   }
 
+  /* ------------------------------------------------------------ 底部固定页脚 */
+
+  function buildStickyFooter() {
+    var footer = document.querySelector(".page__footer");
+    if (!footer) return;
+
+    function update() {
+      var doc = document.documentElement;
+      var threshold = Math.min(700, window.innerHeight * 0.95);
+      var nearBottom =
+        window.scrollY + window.innerHeight >= doc.scrollHeight - threshold;
+      footer.classList.toggle("is-visible", nearBottom);
+    }
+
+    window.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update, { passive: true });
+    window.addEventListener("load", update);
+    update();
+  }
+
+  /* ------------------------------------------------------------ 页内悬浮目录 */
+
+  function buildToc() {
+    var path = location.pathname;
+    var isHome = path === "/" || path === "/index.html" || /about-cn/.test(path);
+    var isPapers = /^\/papers(\/|$)/.test(path);
+    var isArchive = /^\/(year-archive|posts|tags|categories)(\/|$)/.test(path);
+    if (!isHome && !isPapers && !isArchive) return;
+
+    var toc = document.createElement("nav");
+    toc.id = "wg-toc";
+    toc.setAttribute("aria-label", "Section navigation");
+
+    var CAT_ZH = {
+      "Architecture Design": "架构设计",
+      "Cloud Database": "云数据库",
+      "HTAP Database": "HTAP 数据库",
+      "Agentic Database": "智能体数据库",
+      "Distributed Database": "分布式数据库",
+      Query: "查询",
+      "Query Optimization": "查询优化",
+      "Query Execution": "查询执行",
+      "Query Schedule": "查询调度",
+      Storage: "存储",
+      "Database Kernel": "数据库内核",
+      Testing: "测试",
+      Benchmarking: "评测基准",
+      "Data Management": "数据管理",
+      "Related Paper Lists": "相关论文列表",
+      "Learning-based Query Optimization": "基于学习的查询优化",
+      "Semantic Query Optimization": "语义查询优化",
+      "Learned Storage and Index": "学习式存储与索引",
+      "Tuning and Configuration": "调优与配置",
+      "Database System Safety": "数据库系统安全",
+      "LLM Infrastructure": "LLM 基础设施",
+      Google: "谷歌",
+      Amazon: "亚马逊",
+      Tencent: "腾讯",
+      Alibaba: "阿里巴巴",
+      Oracle: "甲骨文",
+      Bytedance: "字节跳动",
+      Huawei: "华为",
+      Microsoft: "微软",
+      Intel: "英特尔"
+    };
+
+    var tocLang = document.documentElement.lang.indexOf("zh") === 0 ? "zh" : "en";
+
+    var heading = document.createElement("div");
+    heading.className = "wg-toc__title";
+
+    var titleText = document.createElement("span");
+    heading.appendChild(titleText);
+
+    var collapse = document.createElement("button");
+    collapse.type = "button";
+    collapse.className = "wg-toc__toggle";
+    collapse.setAttribute("aria-label", "Hide sidebar");
+    collapse.title = "隐藏目录";
+    collapse.textContent = "−";
+    heading.appendChild(collapse);
+    toc.appendChild(heading);
+
+    function tocTitle() {
+      var zh = tocLang === "zh";
+      if (isPapers) return zh ? "分类" : "Sections";
+      if (isArchive) return zh ? "文章" : "Posts";
+      return zh ? "目录" : "Contents";
+    }
+    titleText.textContent = tocTitle();
+
+    var list = document.createElement("ul");
+    toc.appendChild(list);
+    document.body.appendChild(toc);
+    if (isPapers || isArchive) document.body.classList.add("wg-toc-narrow");
+
+    var reopen = document.createElement("button");
+    reopen.type = "button";
+    reopen.id = "wg-toc-reopen";
+    reopen.textContent = "目录";
+    reopen.title = "显示目录";
+    document.body.appendChild(reopen);
+
+    function applyTocState(hidden) {
+      toc.classList.toggle("is-hidden", hidden);
+      reopen.classList.toggle("is-visible", hidden);
+      document.body.classList.toggle("has-wg-toc", !hidden);
+      try {
+        localStorage.setItem("wg_toc_hidden", hidden ? "1" : "0");
+      } catch (e) {}
+    }
+
+    var hidden = false;
+    try {
+      hidden = localStorage.getItem("wg_toc_hidden") === "1";
+    } catch (e) {}
+    applyTocState(hidden);
+
+    collapse.addEventListener("click", function () {
+      applyTocState(true);
+    });
+    reopen.addEventListener("click", function () {
+      applyTocState(false);
+    });
+
+    var headings = [];
+    var links = [];
+
+    function makeId(el, prefix, i) {
+      if (!el.id) el.id = prefix + "-" + i;
+      return el.id;
+    }
+
+    function collect() {
+      if (isHome) {
+        var content = document.querySelector(".page__content");
+        if (!content) return [];
+        return Array.prototype.slice.call(
+          content.querySelectorAll("h1[id], h2[id]")
+        );
+      }
+
+      if (isPapers) {
+        var out = [];
+        var data = window.wgPapersData;
+        var zh = tocLang === "zh";
+
+        out.push({
+          el: document.getElementById("paper-lists"),
+          label: zh ? "论文列表" : "Paper Lists",
+          level: 0
+        });
+
+        if (data && data.repos) {
+          var active = null;
+          data.repos.forEach(function (r) {
+            if (r.key === (window.wgPapersActive || data.repos[0].key)) active = r;
+          });
+          if (!active) active = data.repos[0];
+
+          var nodeSeq = 1;
+          (function walk(nodes, depth) {
+            nodes.forEach(function (n) {
+              var el = document.getElementById("pp-sec-" + nodeSeq++);
+              out.push({
+                el: el,
+                label: zh ? CAT_ZH[n.name] || n.name : n.name,
+                level: depth + 2
+              });
+              if (n.children && n.children.length) walk(n.children, depth + 1);
+            });
+          })(active.tree, 0);
+        }
+
+        out.push({
+          el: document.getElementById("discussions"),
+          label: zh ? "组会分享" : "Group Discussion",
+          level: 0
+        });
+        return out.slice(0, 90);
+      }
+
+      /* 归档页：年份 + 文章标题 */
+      var res = [];
+      var years = document.querySelectorAll(".archive__subtitle[id]");
+      Array.prototype.forEach.call(years, function (el) {
+        res.push(el);
+      });
+      var posts = document.querySelectorAll(".archive .archive__item-title a");
+      Array.prototype.forEach.call(posts, function (a, i) {
+        var h = a.closest("h2, h3") || a.parentNode;
+        makeId(h, "toc-post", i);
+        res.push(h);
+      });
+      return res.slice(0, 45);
+    }
+
+    function rebuild() {
+      headings = collect();
+      if (!headings.length) return;
+
+      links = [];
+      list.innerHTML = "";
+      headings.forEach(function (h, i) {
+        var isObj = h && h.label !== undefined;
+        var el = isObj ? h.el : h;
+        var text = el ? (el.textContent || "").replace("#", "").trim() : "";
+        var label = isObj
+          ? h.label
+          : text.replace(/^[^\s]+\s*/, "") || text;
+        if (!isObj && el && el.classList.contains("archive__subtitle")) label = text;
+
+        var li = document.createElement("li");
+        var lv = isObj ? h.level || 0 : 0;
+        if (lv > 0) li.className = "wg-toc__sub wg-toc__lv" + Math.min(lv, 3);
+        if (!isObj && el && el.classList.contains("archive__subtitle")) li.className = "wg-toc__group";
+
+        var a = document.createElement("a");
+        a.href = "#" + (el ? el.id || "" : "");
+        a.textContent = label;
+        if (isObj && h.action) {
+          a.href = "#paper-lists";
+          a.addEventListener("click", function (e) {
+            e.preventDefault();
+            h.action();
+          });
+        }
+        li.appendChild(a);
+        list.appendChild(li);
+        links.push({ el: a, target: el });
+      });
+      update();
+    }
+
+    function update() {
+      if (!headings.length) return;
+      var css = getComputedStyle(root);
+      var masthead = parseFloat(css.getPropertyValue("--wg-masthead-h") || 60);
+      var mark = window.scrollY + masthead + 44;
+      var active = 0;
+      headings.forEach(function (h, i) {
+        var el = h && h.label !== undefined ? h.el : h;
+        if (!el) return;
+        if (el.getBoundingClientRect().top + window.scrollY <= mark) active = i;
+      });
+      links.forEach(function (item, i) {
+        item.el.classList.toggle("is-active", i === active);
+      });
+    }
+
+    window.wgTocLang = function (lang) {
+      tocLang = lang === "zh" ? "zh" : "en";
+      titleText.textContent = tocTitle();
+      rebuild();
+    };
+
+    window.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update, { passive: true });
+    window.addEventListener("load", rebuild);
+
+    rebuild();
+    /* 论文列表由 papers.js 异步渲染，完成后再刷新目录 */
+    setTimeout(rebuild, 1500);
+    var host = document.getElementById("wg-papers");
+    if (host && window.MutationObserver) {
+      var mo = new MutationObserver(function () {
+        clearTimeout(toc._timer);
+        toc._timer = setTimeout(rebuild, 250);
+      });
+      mo.observe(host, { childList: true, subtree: true });
+    }
+  }
+
   /* ---------------------------------------------------------------- 动画小人 */
 
-  var MASCOT_TIPS = [
-    "Hi there 👋",
-    "Patience is key in life 🏔",
-    "顶部有阅读进度条 →",
-    "右上角可以切换深色模式 ☾",
-    "数据库内核 / 评测 / LLM 基建 🚀"
-  ];
+  var MASCOT_TIPS = {
+    en: [
+      "Hi there 👋",
+      "Patience is key in life 🏔",
+      "Reading progress is up top →",
+      "Dark mode is up there ☾",
+      "Database kernel / Benchmarking / LLM infra 🚀"
+    ],
+    zh: [
+      "你好呀 👋",
+      "耐心是生活的关键 🏔",
+      "顶部有阅读进度条 →",
+      "右上角可以切换深色模式 ☾",
+      "数据库内核 / 评测 / LLM 基建 🚀"
+    ]
+  };
+  var mascotLang = document.documentElement.lang.indexOf("zh") === 0 ? "zh" : "en";
+  var mascotBubble = null;
+  var mascotTipIndex = 0;
+
+  window.wgMascotLang = function (lang) {
+    mascotLang = lang === "zh" ? "zh" : "en";
+    if (mascotBubble) {
+      mascotBubble.textContent = MASCOT_TIPS[mascotLang][mascotTipIndex];
+    }
+  };
 
   function buildMascot() {
     var wrap = document.createElement("div");
@@ -340,8 +641,8 @@
 
     var bubble = wrap.querySelector(".wg-mascot__bubble");
     var pupils = wrap.querySelectorAll(".wg-pupil");
-    var tipIndex = 0;
     var talkTimer = null;
+    mascotBubble = bubble;
 
     /* 眼睛跟随鼠标 */
     if (finePointer && !reduceMotion) {
@@ -376,8 +677,8 @@
       wrap.classList.remove("is-jump");
       void wrap.offsetWidth; /* 重排以重启动画 */
       wrap.classList.add("is-jump");
-      tipIndex = (tipIndex + 1) % MASCOT_TIPS.length;
-      say(MASCOT_TIPS[tipIndex]);
+      mascotTipIndex = (mascotTipIndex + 1) % MASCOT_TIPS[mascotLang].length;
+      say(MASCOT_TIPS[mascotLang][mascotTipIndex]);
     });
 
     wrap.addEventListener("animationend", function (e) {
@@ -434,14 +735,21 @@
     buildTyping();
     buildAnchors();
     buildLightbox();
+    buildStickyFooter();
+    buildToc();
     buildMascot();
     buildReveal();
   }
 
-  window.addEventListener("resize", syncMastheadHeight, { passive: true });
-  window.addEventListener("load", syncMastheadHeight);
+  function syncChromeHeights() {
+    syncMastheadHeight();
+    syncFooterHeight();
+  }
+
+  window.addEventListener("resize", syncChromeHeights, { passive: true });
+  window.addEventListener("load", syncChromeHeights);
   if (document.fonts && document.fonts.ready) {
-    document.fonts.ready.then(syncMastheadHeight);
+    document.fonts.ready.then(syncChromeHeights);
   }
 
   if (document.readyState === "loading") {

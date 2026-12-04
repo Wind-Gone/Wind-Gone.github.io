@@ -1,6 +1,6 @@
 name: Sync paper lists
 
-# 每天抓一次三个 awesome-*-paper 仓库的 README，解析成站内索引
+# 每天抓一次三个 awesome-*-paper 仓库和 DBHammer 讨论班记录，解析成站内索引
 # (assets/data/papers.json)，/papers/ 页面直接读这份文件渲染，
 # 所以论文列表更新后无需手动改站点内容。
 

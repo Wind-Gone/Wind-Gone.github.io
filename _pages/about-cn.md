@@ -1,9 +1,9 @@
 ---
+permalink: /about-cn/
 title: "💁 胡梓锐"
 excerpt: "About me"
 author_profile: true
-redirect_from: 
-  - /about-cn/
+redirect_from:
   - /about-cn.html
 ---
 <div class="wg-hero">
@@ -34,7 +34,7 @@ redirect_from:
 我的研究方向主要包括数据库内核技术，特别是混合事务与分析型数据库系统优化和数据库系统评测。
 我现在也热衷于寻求Agentic数据库系统（包括记忆体设计，语义查询优化等）和LLM Infra的探索，欢迎多多交流合作。
 
-我维护了一系列精选的论文列表，涵盖**[OLAP](/papers/?repo=olap)**，**[AI4DB](/papers/?repo=ai4db)**，以及来自谷歌、亚马逊、阿里巴巴和华为等科技巨头的**[最新行业实践](/papers/?repo=industry)**，旨在帮助感兴趣的朋友们了解这些领域的最新进展。
+我维护了一系列精选的论文列表，涵盖**[OLAP](/papers/?repo=olap#paper-lists)**，**[AI4DB](/papers/?repo=ai4db#paper-lists)**，以及来自谷歌、亚马逊、阿里巴巴和华为等科技巨头的**[最新行业实践](/papers/?repo=industry#paper-lists)**，旨在帮助感兴趣的朋友们了解这些领域的最新进展。
 
 业余爱好是偶尔打打羽毛球🏸, 篮球🏀, 写写书法🖊，唱歌🎤和弹琴🎹.
 
@@ -49,7 +49,7 @@ redirect_from:
   <span class="pub-venue" style="color:#FF1493">VLDB'27</span>
   <span class="pub-body">
     <span class="pub-title">Metis: Revisiting Workload-Aware Multidimensional Histograms for Cardinality Estimation.</span>
-    <span class="pub-authors">Xuhua Huang, Xinyu Xiang, <b>Zirui Hu</b>, et al.</span>
+    <span class="pub-authors">Xuhua Huang, Xinyu Xiang, <b>胡梓锐</b>, et al.</span>
     <span class="pub-meta">CCF-A会议 · 基于直方图的基数预估 · 合作单位: 蚂蚁集团OceanBase</span>
   </span>
 </li>
@@ -58,7 +58,7 @@ redirect_from:
   <span class="pub-venue" style="color:#0aa87a">arXiv'26</span>
   <span class="pub-body">
     <span class="pub-title">Setoka: A Benchmark for Hierarchical User Understanding in Personalized Agents over Heterogeneous Data.</span>
-    <span class="pub-authors">Lingyang Zeng, Guangze Chen, Kaichen Yu, Zhicheng Pan, Siyang Weng, <b>Zirui Hu</b>, et al.</span>
+    <span class="pub-authors">Lingyang Zeng, Guangze Chen, Kaichen Yu, Zhicheng Pan, Siyang Weng, <b>胡梓锐</b>, et al.</span>
     <span class="pub-meta">预印本 · 记忆体, 评测 · 合作单位: 华为</span>
   </span>
 </li>
@@ -67,7 +67,7 @@ redirect_from:
   <span class="pub-venue" style="color:#FF1493">VLDB'26</span>
   <span class="pub-body">
     <span class="pub-title">Vodka: Rethink Benchmarking Philosophy in HTAP Systems.</span>
-    <span class="pub-authors"><b>Zirui Hu</b>, et al.</span>
+    <span class="pub-authors"><b>胡梓锐</b>, et al.</span>
     <span class="pub-meta">CCF-A会议 · HTAP数据库系统, 评测基准 · 合作单位: 蚂蚁集团OceanBase</span>
   </span>
 </li>
@@ -76,7 +76,7 @@ redirect_from:
   <span class="pub-venue" style="color:#FF1493">VLDB'26</span>
   <span class="pub-body">
     <span class="pub-title">Pisco: An Isolation Bug Case Reduction and Deduplication Framework.</span>
-    <span class="pub-authors">Siyang Weng, Hongyu Yang, <b>Zirui Hu</b>, et al.</span>
+    <span class="pub-authors">Siyang Weng, Hongyu Yang, <b>胡梓锐</b>, et al.</span>
     <span class="pub-meta">CCF-A会议 · 事务 Bug · 合作单位: 腾讯</span>
   </span>
 </li>
@@ -85,7 +85,7 @@ redirect_from:
   <span class="pub-venue" style="color:#a89500">TKDE'26</span>
   <span class="pub-body">
     <span class="pub-title">A High-Performance Black-Box Bug-Finding Tool for Database Isolation Levels.</span>
-    <span class="pub-authors">Siyang Weng, Keqiang Li, <b>Zirui Hu</b>, et al.</span>
+    <span class="pub-authors">Siyang Weng, Keqiang Li, <b>胡梓锐</b>, et al.</span>
     <span class="pub-meta">CCF-A期刊 · 隔离级别, 故障验证 · 合作单位: 电科金仓</span>
   </span>
 </li>
@@ -94,7 +94,7 @@ redirect_from:
   <span class="pub-venue" style="color:#0093b5">软件学报'26</span>
   <span class="pub-body">
     <span class="pub-title">Survey on Multimodel and Multimodal Database Query Processing.</span>
-    <span class="pub-authors">Lingyang Zeng, Xuhua Huang, Hongyu Yang, Siyang Weng, <b>Zirui Hu</b>, et al.</span>
+    <span class="pub-authors">Lingyang Zeng, Xuhua Huang, Hongyu Yang, Siyang Weng, <b>胡梓锐</b>, et al.</span>
     <span class="pub-meta">CCF-A中文期刊 · 多模态数据库查询处理 · 合作单位: 电科金仓</span>
   </span>
 </li>
@@ -103,7 +103,7 @@ redirect_from:
   <span class="pub-venue" style="color:#2525CD">BigData'25</span>
   <span class="pub-body">
     <span class="pub-title">Memory-Aware Query Optimization.</span>
-    <span class="pub-authors">Haopu Dong, <b>Zirui Hu</b>, et al.</span>
+    <span class="pub-authors">Haopu Dong, <b>胡梓锐</b>, et al.</span>
     <span class="pub-meta">CCF-C会议 · 查询优化 · 合作单位: 电科金仓</span>
   </span>
 </li>
@@ -112,7 +112,7 @@ redirect_from:
   <span class="pub-venue" style="color:#FF4500">SIGMOD'25</span>
   <span class="pub-body">
     <span class="pub-title">A Query-Aware Enormous Database Generator For System Performance Evaluation.</span>
-    <span class="pub-authors">Xuhua Huang, <b>Zirui Hu</b>, et al.</span>
+    <span class="pub-authors">Xuhua Huang, <b>胡梓锐</b>, et al.</span>
     <span class="pub-meta">CCF-A 会议 · 仿真数据生成 · 合作单位: 蚂蚁集团OceanBase</span>
   </span>
 </li>
@@ -124,7 +124,7 @@ redirect_from:
   </span>
   <span class="pub-body">
     <span class="pub-title">Artemis: A Customizable Workload Generation Toolkit for Benchmarking Cardinality Estimation.</span>
-    <span class="pub-authors"><b>Zirui Hu</b>, et al.</span>
+    <span class="pub-authors"><b>胡梓锐</b>, et al.</span>
     <span class="pub-meta">CCF-A会议 · 基数预估, 评测基准 · 合作单位: 蚂蚁集团OceanBase</span>
   </span>
 </li>
@@ -133,7 +133,7 @@ redirect_from:
   <span class="pub-venue" style="color:#008000">ICDE'25</span>
   <span class="pub-body">
     <span class="pub-title">Rabbit: Retrieval-Augmented Generation Enables Better Automatic Database Knob Tuning.</span>
-    <span class="pub-authors">Wenwen Sun#, Zhicheng Pan#, <b>Zirui Hu</b>, et al.</span>
+    <span class="pub-authors">Wenwen Sun#, Zhicheng Pan#, <b>胡梓锐</b>, et al.</span>
     <span class="pub-meta">CCF-A会议 · 数据库智能化, 大语言模型应用, 系统调优</span>
   </span>
 </li>
@@ -142,7 +142,7 @@ redirect_from:
   <span class="pub-venue" style="color:#FF4500">ICDE'24</span>
   <span class="pub-body">
     <span class="pub-title">Mirage: Generating Enormous Databases for Complex Workloads. IEEE International Conference on Data Engineering.</span>
-    <span class="pub-authors">Qingshuai Wang, Hao Li, <b>Zirui Hu</b>, et al.</span>
+    <span class="pub-authors">Qingshuai Wang, Hao Li, <b>胡梓锐</b>, et al.</span>
     <span class="pub-meta">CCF-A 会议 · 仿真数据生成</span>
   </span>
 </li>
@@ -151,7 +151,7 @@ redirect_from:
   <span class="pub-venue" style="color:#e07b00">DASFAA'24</span>
   <span class="pub-body">
     <span class="pub-title">Touchstone+: Query Aware Database Generation for Match Operators.</span>
-    <span class="pub-authors">Hao Li, Qingshuai Wang, <b>Zirui Hu</b>, et al.</span>
+    <span class="pub-authors">Hao Li, Qingshuai Wang, <b>胡梓锐</b>, et al.</span>
     <span class="pub-meta">CCF-B 会议 · 仿真数据生成 · 合作单位: 蚂蚁集团OceanBase · <a href="https://www.dasfaa2024.org/research-papers/">PDF</a></span>
   </span>
 </li>
@@ -160,7 +160,7 @@ redirect_from:
   <span class="pub-venue" style="color:#7B68EE">Digital Economy &amp; Sustainable Development'24</span>
   <span class="pub-body">
     <span class="pub-title">Determinants of Successful Mergers and Acquisitions in China: Evidence from Machine Learning.</span>
-    <span class="pub-authors">Shengdi Zhou, Faqin Lan, <b>Zirui Hu</b>, et al.</span>
+    <span class="pub-authors">Shengdi Zhou, Faqin Lan, <b>胡梓锐</b>, et al.</span>
     <span class="pub-meta">金融 · 期刊 · 机器学习的金融应用</span>
   </span>
 </li>
@@ -168,7 +168,7 @@ redirect_from:
 <li class="pub">
   <span class="pub-venue" style="color:#0093b5">软件学报'24</span>
   <span class="pub-body">
-    <span class="pub-authors">Siyang Weng, Rong Yu, Qingshuai Wang, <b>Zirui Hu</b>, et al.</span>
+    <span class="pub-authors">Siyang Weng, Rong Yu, Qingshuai Wang, <b>胡梓锐</b>, et al.</span>
     <span class="pub-meta">CCF-A中文期刊 · HTAP 数据库评测基准 · 合作单位: 蚂蚁集团OceanBase; 华为</span>
   </span>
 </li>
@@ -177,7 +177,7 @@ redirect_from:
   <span class="pub-venue" style="color:#0093b5">软件学报'23</span>
   <span class="pub-body">
     <span class="pub-title">HTAP 数据库系统数据共享模型和优化策略.</span>
-    <span class="pub-authors"><b>Zirui Hu</b>, et al.</span>
+    <span class="pub-authors"><b>胡梓锐</b>, et al.</span>
     <span class="pub-meta">CCF-A中文期刊 · HTAP 数据库</span>
   </span>
 </li>
@@ -238,20 +238,10 @@ redirect_from:
 ======
 - ACM 国际网络搜索与数据挖掘大会（WSDM 2027，CCF-B）程序委员会委员
 
-📑 组会论文分享
+📑 组会分享
 ======
-1. Retrofitting High Availability Mechanism to Tame Hybrid Transaction/Analytical Processing. 2021 OSDI, 主题: HTAP 系统, [PDF](https://www.usenix.org/system/files/osdi21-shen.pdf), [PPT](https://drive.google.com/file/d/1i6pmXBc1WdhZRkaizX-6G-WOZlElf-VU/view).
-2. Are We Ready For Learned Cardinality Estimation? 2021 VLDB, 主题: AI4基数预估, [PDF](https://www.vldb.org/pvldb/vol14/p1640-wang.pdf), [PPT](https://drive.google.com/file/d/1F8twJ03I1OLef80c4g5oe5yeZqe2iFKX/view?usp=drive_open&edoph=true).
-3. Zero-Shot Cost Models for Out-of-the-box Learned Cost Prediction. 2022 VLDB, 主题: AI4代价模型, [PDF](https://dl.acm.org/doi/abs/10.14778/3551793.3551799), [PPT](https://drive.google.com/file/d/1_q--_4vFsc5N4BPDjWshckdGvEW4j4xE/view).
-4. Diva: Making MVCC Systems HTAP-Friendly. 2022 SIGMOD, 主题: HTAP & MVCC, [PDF](https://dl.acm.org/doi/10.1145/3514221.3526135), [PPT](https://drive.google.com/file/d/1C0EB9mpynqDDtqmoGWTxvhzhEDk4QO8r/view).
-5. Lero: A Learning-to-Rank Query Optimizer. 2023 VLDB, 主题: AI4查询优化器, [PDF](https://www.vldb.org/pvldb/vol16/p1466-zhu.pdf), [PPT](https://drive.google.com/file/d/1gwtONL8kD4L1Nqb0r6aTnZ0oXtHi9xvX/view).
-6. Detecting Logic Bugs of Join Optimizations in DBMS. 2023 SIGMOD, 主题: 功能故障检测, [PDF](https://dl.acm.org/doi/10.1145/3588909), [PPT](https://drive.google.com/file/d/1Iy5OEq8U8Skr3cst46Sn7gzMcPfhLiPI/view?edoph=true).
-7. Detecting Metadata-Related Logic Bugs in Database Systems via Raw Database Construction. 2024 VLDB, 主题: 功能故障检测, [PDF](https://www.vldb.org/pvldb/vol17/p1884-song.pdf), [PPT](https://drive.google.com/file/d/1ZCI9dANM75MNMbQepjw5-Ze4sgrcDgs1/view).
-8. PUPPY: Finding Performance Degradation Bugs in DBMSs via Limited-Optimization Plan Construction. 2025 ICSE, Theme: 性能故障检测, [PDF](https://wingtecher.com/themes/WingTecherResearch/assets/papers/paper_from_25/Puppy_ICSE25.pdf), [PPT](https://drive.google.com/drive/folders/1kOWcLKef_75lYUnFiKgFhJQyaaNbXrXp?dmr=1&ec=wgc-drive-globalnav-goto).
-9. Constant Optimization Driven Database System Testing. 2025 SIGMOD, 主题: 功能故障检测, [PDF](https://dl.acm.org/doi/pdf/10.1145/3709674), [PPT](https://drive.google.com/drive/folders/1kOWcLKef_75lYUnFiKgFhJQyaaNbXrXp?dmr=1&ec=wgc-drive-globalnav-goto).
-10. TXSQL: Lock Optimizations Towards High Contented Workloads. 2025 SIGMOD, 主题: 热点锁优化, [PDF](https://dl.acm.org/doi/epdf/10.1145/3722212.3724457), [PPT](https://drive.google.com/drive/folders/1kOWcLKef_75lYUnFiKgFhJQyaaNbXrXp).
 
-> 请注意，本 ppt 仅限于个人学习所用。同时该批论文是拜读他人论文的学习记录，如果有细节的问题麻烦联系原文的作者。如有纰漏还望见谅！更多的内容存放在实验室的[仓库](https://github.com/DBHammer/PaperDiscussion)[![](https://img.shields.io/github/stars/DBHammer/PaperDiscussion?style=social&label=Code+Stars)](https://github.com/DBHammer/PaperDiscussion).
+DBHammer 实验室组会 PPT（每周自动更新）已整理到[论文列表 → 组会分享](/papers/#discussions)。
 
 
 🪐 亲爱的游客

@@ -765,6 +765,11 @@
     }
   }
 
+  /* 一键翻译会替换正文 HTML，这里提供重绑定入口 */
+  window.wgVisitorsReinit = function () {
+    init();
+  };
+
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", init);
   } else {

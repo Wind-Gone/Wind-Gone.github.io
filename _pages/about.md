@@ -29,12 +29,12 @@ redirect_from:
   </div>
 </div>
 
-I am Hu Zirui 胡梓锐 (2001.02), received my B.Eng. degree (2018 - 2022) from [Software Engineering College](https://www.sei.ecnu.edu.cn/) and [Department of Chinese Language and Literature](https://zhwx.ecnu.edu.cn/) of [East China Normal University](https://www.ecnu.edu.cn/) in 2022.
-I am a Fifth-Year PhD student advised by Prof. [Rong Zhang](https://dblp.org/pid/13/5366-2.html) and co-advised by Prof. [Xuan Zhou](https://xuanzhouhub.github.io/xuanzhouhub/) at [School of Data Science and Engineering](https://dase.ecnu.edu.cn/) (DaSE) of East China Normal University (2022.09 - 2027.06 in theroy).
+I am Zirui Hu (pronounced roughly "tsuh-ray hoo") (2001.02), received my B.Eng. degree (2018 - 2022) from [Software Engineering College](https://www.sei.ecnu.edu.cn/) and [Department of Chinese Language and Literature](https://zhwx.ecnu.edu.cn/) of [East China Normal University](https://www.ecnu.edu.cn/) in 2022.
+I am a Fifth-Year PhD student advised by Prof. [Rong Zhang](https://dblp.org/pid/13/5366-2.html) and co-advised by Prof. [Xuan Zhou](https://xuanzhouhub.github.io/xuanzhouhub/) at [School of Data Science and Engineering](https://dase.ecnu.edu.cn/) (DaSE) of East China Normal University (2022.09 - 2027.06 in theory).
 
 My research focuses on database kernel technology, especially for HTAP Database Systems Optimization and Database Benchmarking. I am actively exploring directions in Agentic Database (including agent memory and semantic query optimization) and LLM infrastructure, and I would very much welcome opportunities for discussion and collaboration.
 
-I maintain curated, searchable paper lists for **[OLAP](/papers/?repo=olap)**, **[AI4DB](/papers/?repo=ai4db)** and **[cutting-edge industry practices](/papers/?repo=industry)** from leading tech giants such as Google, Amazon, Alibaba, and Huawei. These resources aim to keep researchers and practitioners up to date with the latest advancements in these fields.
+I maintain curated, searchable paper lists for **[OLAP](/papers/?repo=olap#paper-lists)**, **[AI4DB](/papers/?repo=ai4db#paper-lists)** and **[cutting-edge industry practices](/papers/?repo=industry#paper-lists)** from leading tech giants such as Google, Amazon, Alibaba, and Huawei. These resources aim to keep researchers and practitioners up to date with the latest advancements in these fields.
 
 I love badminton🏸, basketball🏀, calligraphy🖊, singing🎤 and piano🎹 in my spare time.
 
@@ -191,7 +191,7 @@ I love badminton🏸, basketball🏀, calligraphy🖊, singing🎤 and piano🎹
 
 </ul>
 
-🎖 Honors & Awards
+🎖 Honors
 ======
 
 1. 2026 **Outstanding Student Cadre** in School of Data Science and Engineering of ECNU
@@ -238,20 +238,10 @@ I love badminton🏸, basketball🏀, calligraphy🖊, singing🎤 and piano🎹
 ======
 - Program Committee Member, ACM International Conference on Web Search and Data Mining (WSDM 2027, CCF-B)
 
-📑 Interesting Paper Sharing
+📑 Group Discussion
 ======
-1. Retrofitting High Availability Mechanism to Tame Hybrid Transaction/Analytical Processing. 2021 OSDI, Theme: HTAP System, [PDF](https://www.usenix.org/system/files/osdi21-shen.pdf), [PPT](https://drive.google.com/file/d/1i6pmXBc1WdhZRkaizX-6G-WOZlElf-VU/view).
-2. Are We Ready For Learned Cardinality Estimation? 2021 VLDB, Theme: AI4Cardinality Estimation, [PDF](https://www.vldb.org/pvldb/vol14/p1640-wang.pdf), [PPT](https://drive.google.com/file/d/1F8twJ03I1OLef80c4g5oe5yeZqe2iFKX/view?usp=drive_open&edoph=true).
-3. Zero-Shot Cost Models for Out-of-the-box Learned Cost Prediction. 2022 VLDB, Theme: AI4Cost Model, [PDF](https://dl.acm.org/doi/abs/10.14778/3551793.3551799), [PPT](https://drive.google.com/file/d/1_q--_4vFsc5N4BPDjWshckdGvEW4j4xE/view).
-4. Diva: Making MVCC Systems HTAP-Friendly. 2022 SIGMOD, Theme: HTAP & MVCC, [PDF](https://dl.acm.org/doi/10.1145/3514221.3526135), [PPT](https://drive.google.com/file/d/1C0EB9mpynqDDtqmoGWTxvhzhEDk4QO8r/view).
-5. Lero: A Learning-to-Rank Query Optimizer. 2023 VLDB, Theme: AI4Query Optimizer, [PDF](https://www.vldb.org/pvldb/vol16/p1466-zhu.pdf), [PPT](https://drive.google.com/file/d/1gwtONL8kD4L1Nqb0r6aTnZ0oXtHi9xvX/view).
-6. Detecting Logic Bugs of Join Optimizations in DBMS. 2023 SIGMOD, Theme: Functional Bug Detection, [PDF](https://dl.acm.org/doi/10.1145/3588909), [PPT](https://drive.google.com/file/d/1Iy5OEq8U8Skr3cst46Sn7gzMcPfhLiPI/view?edoph=true).
-7. Detecting Metadata-Related Logic Bugs in Database Systems via Raw Database Construction. 2024 VLDB, Theme: Functional Bug Detection, [PDF](https://www.vldb.org/pvldb/vol17/p1884-song.pdf), [PPT](https://drive.google.com/file/d/1ZCI9dANM75MNMbQepjw5-Ze4sgrcDgs1/view).
-8. PUPPY: Finding Performance Degradation Bugs in DBMSs via Limited-Optimization Plan Construction. 2025 ICSE, Theme: Performance Bug Detection, [PDF](https://wingtecher.com/themes/WingTecherResearch/assets/papers/paper_from_25/Puppy_ICSE25.pdf), [PPT](https://drive.google.com/drive/folders/1kOWcLKef_75lYUnFiKgFhJQyaaNbXrXp?dmr=1&ec=wgc-drive-globalnav-goto).
-9. Constant Optimization Driven Database System Testing. 2025 SIGMOD, Theme: Functional Bug Detection, [PDF](https://dl.acm.org/doi/pdf/10.1145/3709674), [PPT](https://drive.google.com/drive/folders/1kOWcLKef_75lYUnFiKgFhJQyaaNbXrXp?dmr=1&ec=wgc-drive-globalnav-goto).
-10. TXSQL: Lock Optimizations Towards High Contented Workloads. 2025 SIGMOD, Theme: Lock Optimization in Hotspot, [PDF](https://dl.acm.org/doi/epdf/10.1145/3722212.3724457), [PPT](https://drive.google.com/drive/folders/1kOWcLKef_75lYUnFiKgFhJQyaaNbXrXp).
 
-> Please note, these PowerPoints are intended solely for personal learning purposes. All papers discussed here are authored by others, not by us. If you have any detailed questions or would like to explore the research further, please refer to the original authors of the respective papers. If there are any errors or omissions, your understanding is appreciated! More papers can be found in this [repo](https://github.com/DBHammer/PaperDiscussion) [![](https://img.shields.io/github/stars/DBHammer/PaperDiscussion?style=social&label=Code+Stars)](https://github.com/DBHammer/PaperDiscussion).
+DBHammer lab's weekly paper discussion slides (synced every week) are now browsable in [Paper Lists → Group Discussion](/papers/#discussions).
 
 🪐 Kind Visitors
 ======

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""把三个 awesome-*-paper 仓库的 README 解析成站点内的论文索引。
+"""把三个 awesome-*-paper 仓库以及 DBHammer 讨论班记录解析成站点内的索引。
 
 输出 assets/data/papers.json，由 /papers/ 页面在站内渲染（不跳转 GitHub）。
 由 .github/workflows/papers-sync.yml 每天执行一次。
@@ -16,6 +16,7 @@ import os
 import re
 import urllib.request
 from datetime import datetime, timezone
+from urllib.parse import urljoin
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "assets", "data", "papers.json")
@@ -28,14 +29,49 @@ REPOS = [
         "label": "Industry",
         "repo": "https://github.com/Wind-Gone/awesome-dbgiant-Industry-paper",
     },
+    {
+        "key": "dbhammer",
+        "label": "DBHammer PPT",
+        "repo": "https://github.com/DBHammer/PaperDiscussion",
+        "kind": "table",
+    },
 ]
 
 HEADING_RE = re.compile(r"^(#{1,6})\s+(.*)$")
 ITEM_PREFIX_RE = re.compile(r"^\s*(?:\d+\.|[-*+])\s+(?=\[)")
 VENUE_RE = re.compile(r"\[\s*([A-Za-z][A-Za-z&.\s]*?)\s*'?(\d{2,4})\s*\]")
 CODE_RE = re.compile(r"(https?://github\.com/[^\s)\]]+)")
+TABLE_LINK_RE = re.compile(r"\[\s*([^\]]+?)\s*\]\(\s*([^)]+?)\s*\)")
+DATE_RE = re.compile(r"^\d{4}\.\d{1,2}\.\d{1,2}$")
+PPT_BASE = "https://github.com/DBHammer/PaperDiscussion/blob/main/"
 
 SKIP_SECTIONS = {"table of content", "table of contents", "contributing", "acknowledge"}
+
+# 渲染层的会议词表映射：统一别名与会议本身，保留年份不动
+VENUE_CANON = {
+    "PVLDB": "VLDB",
+    "VLDBJ": "VLDB",
+    "VLDB JOURNAL": "VLDB",
+    "SIGMOD INDUSTRY": "SIGMOD",
+    "SIGMOD INDUSTRIAL": "SIGMOD",
+    "SIGMOD RECORD": "SIGMOD",
+    "ARXIV": "arXiv",
+    "PREPRINT": "arXiv",
+    "PREPRINTS": "arXiv",
+}
+
+# 去掉 demo / tutorial / industry 等会议后缀，只留会议本身
+VENUE_SUFFIX_RE = re.compile(
+    r"\s+(?:industry|industrial|demo|demos|tutorial|tutorials|workshop|track|record)$",
+    re.IGNORECASE,
+)
+
+
+def normalize_venue(name):
+    """词表映射 + 正则去后缀，返回站内统一的会议名。"""
+    v = re.sub(r"\s+", " ", (name or "")).strip()
+    v = VENUE_SUFFIX_RE.sub("", v).strip()
+    return VENUE_CANON.get(v.upper(), v)
 
 
 def clean_text(text):
@@ -158,7 +194,7 @@ def parse_markdown(md):
 
         venues = []
         for vm in VENUE_RE.finditer(tail):
-            venue = re.sub(r"\s+", " ", vm.group(1)).strip()
+            venue = normalize_venue(vm.group(1))
             venues.append("%s %s" % (venue, vm.group(2)))
 
         alias = ""
@@ -184,6 +220,14 @@ def parse_markdown(md):
             }
         )
 
+    finalize_tree(root)
+    tree = [c for c in root["children"] if c["count"] > 0]
+    return tree, sum(c["count"] for c in tree)
+
+
+def finalize_tree(root):
+    """统计每个分组的条目数，丢弃空分组。"""
+
     def finalize(node):
         total = len(node["items"])
         kept = []
@@ -197,6 +241,68 @@ def parse_markdown(md):
 
     for child in root["children"]:
         finalize(child)
+
+
+def parse_table(md):
+    """解析 DBHammer/PaperDiscussion 的讨论班表格（时间/题目/会议/年份/链接/宣讲人）。"""
+    root = new_node("", 0)
+    nodes = {}
+
+    for raw in md.splitlines():
+        line = raw.strip()
+        if not line.startswith("|"):
+            continue
+        cells = [c.strip() for c in line.strip("|").split("|")]
+        if len(cells) < 6:
+            continue
+        date, title, venue, paper_year, links_cell, presenter = cells[:6]
+        if not DATE_RE.match(date):
+            continue
+
+        title = clean_text(re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", title))
+        if not title:
+            continue
+
+        links = {}
+        for label, url in TABLE_LINK_RE.findall(links_cell):
+            label = clean_text(label).lower()
+            url = urljoin(PPT_BASE, url.strip())
+            if label in ("ppt", "slides", "slide"):
+                links.setdefault("ppt", url)
+            elif label in ("pdf", "paper"):
+                links.setdefault("pdf", url)
+
+        ppt = links.get("ppt")
+        if not ppt:
+            continue  # 只收录讨论班做过 PPT 的条目
+
+        year = int(date[:4])
+        node = nodes.get(year)
+        if node is None:
+            node = nodes[year] = new_node(str(year), 2)
+            root["children"].append(node)
+
+        paper_year = paper_year.strip()
+        venue = normalize_venue(venue)
+        venues = ["%s %s" % (venue, paper_year)] if venue else []
+        node["items"].append(
+            {
+                "title": title,
+                "url": ppt,
+                "venues": venues,
+                "year": year,
+                "alias": date,
+                "code": "",
+                "links": [{"label": "PDF", "url": links["pdf"]}] if "pdf" in links else [],
+                # 宣讲人姓名默认不展示，前端可用 SHOW_PRESENTER 开关恢复
+                "presenter": presenter,
+            }
+        )
+
+    for node in root["children"]:
+        node["items"].sort(key=lambda it: it["alias"], reverse=True)
+
+    finalize_tree(root)
     tree = [c for c in root["children"] if c["count"] > 0]
     return tree, sum(c["count"] for c in tree)
 
@@ -229,7 +335,10 @@ def main():
 
     for repo in REPOS:
         md = fetch_readme(repo["repo"])
-        tree, count = parse_markdown(md)
+        if repo.get("kind") == "table":
+            tree, count = parse_table(md)
+        else:
+            tree, count = parse_markdown(md)
 
         venues = {}
         for node in tree:
@@ -256,6 +365,26 @@ def main():
             "%-9s %4d 条，%d 个一级分组，%d 种会议"
             % (repo["label"], count, len(tree), len(venues))
         )
+
+    venues_all = {}
+    years_all = {}
+    for repo in payload["repos"]:
+        stack = list(repo["tree"])
+        while stack:
+            node = stack.pop()
+            for it in node["items"]:
+                for v in it["venues"]:
+                    name = re.sub(r"\s*\d{2,4}$", "", v).strip()
+                    if name:
+                        venues_all[name] = venues_all.get(name, 0) + 1
+                if it.get("year"):
+                    years_all[str(it["year"])] = years_all.get(str(it["year"]), 0) + 1
+            stack.extend(node["children"])
+
+    payload["filters"] = {
+        "venues": dict(sorted(venues_all.items(), key=lambda kv: -kv[1])[:10]),
+        "years": dict(sorted(years_all.items(), key=lambda kv: -int(kv[0]), reverse=False)[:8]),
+    }
 
     payload["total"] = total
     payload["generated_at"] = datetime.now(timezone.utc).strftime("%Y-%m-%d")
