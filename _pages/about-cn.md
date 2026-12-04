@@ -168,6 +168,7 @@ redirect_from:
 <li class="pub">
   <span class="pub-venue" style="color:#0093b5">软件学报'24</span>
   <span class="pub-body">
+    <span class="pub-title">HTAP 数据库基准的评测能力研究.</span>
     <span class="pub-authors">Siyang Weng, Rong Yu, Qingshuai Wang, <b>胡梓锐</b>, et al.</span>
     <span class="pub-meta">CCF-A中文期刊 · HTAP 数据库评测基准 · 合作单位: 蚂蚁集团OceanBase; 华为</span>
   </span>
