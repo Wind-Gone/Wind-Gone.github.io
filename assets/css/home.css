@@ -2864,3 +2864,181 @@ html[data-theme="dark"] #wg-toc {
 
 
 
+
+/* --------------------------------------------------------------------------
+   19. 全局纵向间距收紧
+   -------------------------------------------------------------------------- */
+
+#main {
+  margin-top: 0.7em;
+}
+
+.page__title + .page__meta {
+  margin-top: -0.25em;
+}
+
+.page__meta {
+  margin-top: 1em;
+}
+
+.page__content > p {
+  margin-bottom: 0.4em;
+  line-height: 1.7;
+}
+
+.page__content > p:first-of-type {
+  line-height: 1.72;
+}
+
+.page__content h1,
+.page__content h2 {
+  margin-top: 0.95em;
+  margin-bottom: 0.3em;
+}
+
+.page__content h3,
+.page__content h4 {
+  margin-top: 1em;
+  margin-bottom: 0.25em;
+}
+
+.page__content ul,
+.page__content ol {
+  margin-top: 0.2em;
+  margin-bottom: 0.45em;
+}
+
+.page__content li {
+  padding-top: 0.05em;
+  padding-bottom: 0.05em;
+  margin-bottom: 0.08em;
+}
+
+.page__content blockquote {
+  margin-top: 0.5em;
+  margin-bottom: 0.5em;
+}
+
+.page__share {
+  margin-top: 0.6em;
+}
+
+/* Hero */
+.wg-hero {
+  padding: 0.7em 1em;
+  margin-bottom: 0.6em;
+}
+
+.wg-hero__desc {
+  margin: 0.25em 0 0.4em;
+}
+
+.wg-hero__tags {
+  gap: 0.25em;
+  margin-bottom: 0.45em;
+}
+
+.wg-hero__actions {
+  gap: 0.35em;
+}
+
+/* 出版物 */
+.pub-list > li.pub {
+  padding: 0.3em 0.8em;
+  margin-bottom: 0.12em;
+}
+
+.pub-authors {
+  margin-top: 0.1em;
+}
+
+.pub-meta {
+  margin-top: 0.15em;
+}
+
+/* 博客归档 */
+.archive__subtitle {
+  margin: 0.9em 0 0.3em;
+}
+
+.archive .list__item {
+  padding: 0.55em 0.9em;
+  margin-bottom: 0.18em;
+}
+
+.archive__item-excerpt {
+  margin-top: 0.15em;
+}
+
+.pagination {
+  margin-top: 0.8em;
+  padding-top: 0.8em;
+}
+
+/* 访客模块 */
+.wg-visitors {
+  gap: 0.45em;
+  margin: 0.3em 0 0.6em;
+}
+
+.wg-visitors__item {
+  padding: 0.5em 0.75em;
+}
+
+.wg-vmap {
+  margin: 0.25em 0 0.6em;
+  padding: 0.6em 1em 0.5em;
+}
+
+.wg-vmap__canvas {
+  height: 260px;
+}
+
+@media screen and (max-width: 600px) {
+  .wg-vmap__canvas {
+    height: 200px;
+  }
+}
+
+/* 论文页 */
+.pp-jump {
+  margin: 0.5em 0 0.7em;
+}
+
+.pp-section + .pp-section {
+  margin-top: 1.4em;
+  padding-top: 0.9em;
+}
+
+.pp-section__head {
+  margin-bottom: 0.45em;
+}
+
+.pp__section-title {
+  margin-top: 0.9em;
+  margin-bottom: 0.3em;
+}
+
+.pp__sec--d1 > .pp__section-title,
+.pp__sec--d2 > .pp__section-title,
+.pp__sec--d3 > .pp__section-title {
+  margin-top: 0.65em;
+}
+
+.pp__meta {
+  margin-bottom: 0.5em;
+}
+
+.pp__chips {
+  gap: 0.25em;
+}
+
+/* 页脚 */
+.page__footer {
+  margin-top: 0.9em;
+}
+
+.page__footer footer {
+  padding-top: 0.5em;
+  padding-bottom: 0.5em;
+}
