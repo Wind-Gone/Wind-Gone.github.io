@@ -50,7 +50,7 @@ redirect_from:
   <span class="pub-body">
     <span class="pub-title">Metis: Revisiting Workload-Aware Multidimensional Histograms for Cardinality Estimation.</span>
     <span class="pub-authors">Xuhua Huang, Xinyu Xiang, <b>胡梓锐</b>, et al.</span>
-    <span class="pub-meta">CCF-A会议 · 基于直方图的基数预估 · 合作单位: 蚂蚁集团OceanBase</span>
+    <span class="pub-meta">CCF-A会议 · 基于直方图的基数预估 · 合作单位: <span class="org-logo org-logo--ant" role="img" aria-label="蚂蚁集团"></span>蚂蚁集团 <span class="org-logo org-logo--oceanbase" role="img" aria-label="OceanBase"></span>OceanBase</span>
   </span>
 </li>
 
@@ -59,7 +59,7 @@ redirect_from:
   <span class="pub-body">
     <span class="pub-title">Setoka: A Benchmark for Hierarchical User Understanding in Personalized Agents over Heterogeneous Data.</span>
     <span class="pub-authors">Lingyang Zeng, Guangze Chen, Kaichen Yu, Zhicheng Pan, Siyang Weng, <b>胡梓锐</b>, et al.</span>
-    <span class="pub-meta">预印本 · 记忆体, 评测 · 合作单位: 华为</span>
+    <span class="pub-meta">预印本 · 记忆体, 评测 · 合作单位: <span class="org-logo org-logo--huawei" role="img" aria-label="华为"></span>华为</span>
   </span>
 </li>
 
@@ -68,7 +68,7 @@ redirect_from:
   <span class="pub-body">
     <span class="pub-title">Vodka: Rethink Benchmarking Philosophy in HTAP Systems.</span>
     <span class="pub-authors"><b>胡梓锐</b>, et al.</span>
-    <span class="pub-meta">CCF-A会议 · HTAP数据库系统, 评测基准 · 合作单位: 蚂蚁集团OceanBase</span>
+    <span class="pub-meta">CCF-A会议 · HTAP数据库系统, 评测基准 · 合作单位: <span class="org-logo org-logo--ant" role="img" aria-label="蚂蚁集团"></span>蚂蚁集团 <span class="org-logo org-logo--oceanbase" role="img" aria-label="OceanBase"></span>OceanBase</span>
   </span>
 </li>
 
@@ -77,7 +77,7 @@ redirect_from:
   <span class="pub-body">
     <span class="pub-title">Pisco: An Isolation Bug Case Reduction and Deduplication Framework.</span>
     <span class="pub-authors">Siyang Weng, Hongyu Yang, <b>胡梓锐</b>, et al.</span>
-    <span class="pub-meta">CCF-A会议 · 事务 Bug · 合作单位: 腾讯</span>
+    <span class="pub-meta">CCF-A会议 · 事务 Bug · 合作单位: <span class="org-logo org-logo--tencent" role="img" aria-label="腾讯"></span>腾讯</span>
   </span>
 </li>
 
@@ -86,7 +86,7 @@ redirect_from:
   <span class="pub-body">
     <span class="pub-title">A High-Performance Black-Box Bug-Finding Tool for Database Isolation Levels.</span>
     <span class="pub-authors">Siyang Weng, Keqiang Li, <b>胡梓锐</b>, et al.</span>
-    <span class="pub-meta">CCF-A期刊 · 隔离级别, 故障验证 · 合作单位: 电科金仓</span>
+    <span class="pub-meta">CCF-A期刊 · 隔离级别, 故障验证 · 合作单位: <span class="org-logo org-logo--kingbase" role="img" aria-label="电科金仓"></span>电科金仓</span>
   </span>
 </li>
 
@@ -95,7 +95,7 @@ redirect_from:
   <span class="pub-body">
     <span class="pub-title">Survey on Multimodel and Multimodal Database Query Processing.</span>
     <span class="pub-authors">Lingyang Zeng, Xuhua Huang, Hongyu Yang, Siyang Weng, <b>胡梓锐</b>, et al.</span>
-    <span class="pub-meta">CCF-A中文期刊 · 多模态数据库查询处理 · 合作单位: 电科金仓</span>
+    <span class="pub-meta">CCF-A中文期刊 · 多模态数据库查询处理 · 合作单位: <span class="org-logo org-logo--kingbase" role="img" aria-label="电科金仓"></span>电科金仓</span>
   </span>
 </li>
 
@@ -104,7 +104,7 @@ redirect_from:
   <span class="pub-body">
     <span class="pub-title">Memory-Aware Query Optimization.</span>
     <span class="pub-authors">Haopu Dong, <b>胡梓锐</b>, et al.</span>
-    <span class="pub-meta">CCF-C会议 · 查询优化 · 合作单位: 电科金仓</span>
+    <span class="pub-meta">CCF-C会议 · 查询优化 · 合作单位: <span class="org-logo org-logo--kingbase" role="img" aria-label="电科金仓"></span>电科金仓</span>
   </span>
 </li>
 
@@ -113,7 +113,7 @@ redirect_from:
   <span class="pub-body">
     <span class="pub-title">A Query-Aware Enormous Database Generator For System Performance Evaluation.</span>
     <span class="pub-authors">Xuhua Huang, <b>胡梓锐</b>, et al.</span>
-    <span class="pub-meta">CCF-A 会议 · 仿真数据生成 · 合作单位: 蚂蚁集团OceanBase</span>
+    <span class="pub-meta">CCF-A 会议 · 仿真数据生成 · 合作单位: <span class="org-logo org-logo--ant" role="img" aria-label="蚂蚁集团"></span>蚂蚁集团 <span class="org-logo org-logo--oceanbase" role="img" aria-label="OceanBase"></span>OceanBase</span>
   </span>
 </li>
 
@@ -125,7 +125,7 @@ redirect_from:
   <span class="pub-body">
     <span class="pub-title">Artemis: A Customizable Workload Generation Toolkit for Benchmarking Cardinality Estimation.</span>
     <span class="pub-authors"><b>胡梓锐</b>, et al.</span>
-    <span class="pub-meta">CCF-A会议 · 基数预估, 评测基准 · 合作单位: 蚂蚁集团OceanBase</span>
+    <span class="pub-meta">CCF-A会议 · 基数预估, 评测基准 · 合作单位: <span class="org-logo org-logo--ant" role="img" aria-label="蚂蚁集团"></span>蚂蚁集团 <span class="org-logo org-logo--oceanbase" role="img" aria-label="OceanBase"></span>OceanBase</span>
   </span>
 </li>
 
@@ -152,7 +152,7 @@ redirect_from:
   <span class="pub-body">
     <span class="pub-title">Touchstone+: Query Aware Database Generation for Match Operators.</span>
     <span class="pub-authors">Hao Li, Qingshuai Wang, <b>胡梓锐</b>, et al.</span>
-    <span class="pub-meta">CCF-B 会议 · 仿真数据生成 · 合作单位: 蚂蚁集团OceanBase · <a href="https://www.dasfaa2024.org/research-papers/">PDF</a></span>
+    <span class="pub-meta">CCF-B 会议 · 仿真数据生成 · 合作单位: <span class="org-logo org-logo--ant" role="img" aria-label="蚂蚁集团"></span>蚂蚁集团 <span class="org-logo org-logo--oceanbase" role="img" aria-label="OceanBase"></span>OceanBase · <a href="https://www.dasfaa2024.org/research-papers/">PDF</a></span>
   </span>
 </li>
 
@@ -170,7 +170,7 @@ redirect_from:
   <span class="pub-body">
     <span class="pub-title">HTAP 数据库基准的评测能力研究.</span>
     <span class="pub-authors">Siyang Weng, Rong Yu, Qingshuai Wang, <b>胡梓锐</b>, et al.</span>
-    <span class="pub-meta">CCF-A中文期刊 · HTAP 数据库评测基准 · 合作单位: 蚂蚁集团OceanBase; 华为</span>
+    <span class="pub-meta">CCF-A中文期刊 · HTAP 数据库评测基准 · 合作单位: <span class="org-logo org-logo--ant" role="img" aria-label="蚂蚁集团"></span>蚂蚁集团 <span class="org-logo org-logo--oceanbase" role="img" aria-label="OceanBase"></span>OceanBase; <span class="org-logo org-logo--huawei" role="img" aria-label="华为"></span>华为</span>
   </span>
 </li>
 
@@ -222,13 +222,13 @@ redirect_from:
 
 🏦 实习
 ======
-- 腾讯, TEG数据库研发部存储引擎组实习生, 腾讯犀牛鸟精英人才计划, 深圳 & 上海 中国 (2025.09-2026.09, 导师: Summer Wu, [Yuxing Chen](https://axingguchen.github.io/)).
+- <span class="org-logo org-logo--tencent" role="img" aria-label="腾讯"></span>腾讯, TEG数据库研发部存储引擎组实习生, 腾讯犀牛鸟精英人才计划, 深圳 & 上海 中国 (2025.09-2026.09, 导师: Summer Wu, [Yuxing Chen](https://axingguchen.github.io/)).
   
 🎙 受邀讲座
 ======
 - IEEE International Conference on Data Engineering (ICDE) (主题: Mirage: Generating Enormous Databases for Complex Workloads, [PPT](https://drive.google.com/file/d/1d6l-DYOa3F9f7QUvvktf0fxUx5zOyZHe/view?usp=sharing)) @ 乌特勒支 荷兰, 2024 夏.
-- 平凯星辰 TiDB 人才计划导师 (主题: 基于学习的基数预估/代价计算, [PPT]()) @ 上海 中国, 2022 冬.
-- 字节跳动 ByteHouse 技术分享 (主题: 查询感知的数据生成) @ 上海 中国, 2025 夏.
+- <span class="org-logo org-logo--pingcap" role="img" aria-label="平凯星辰"></span>平凯星辰 TiDB 人才计划导师 (主题: 基于学习的基数预估/代价计算, [PPT]()) @ 上海 中国, 2022 冬.
+- <span class="org-logo org-logo--bytedance" role="img" aria-label="字节跳动"></span>字节跳动 ByteHouse 技术分享 (主题: 查询感知的数据生成) @ 上海 中国, 2025 夏.
 
 📚 教学经历
 ======

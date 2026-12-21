@@ -638,6 +638,76 @@ html[data-theme="dark"] .pub-venue {
   opacity: 0.92;
 }
 
+/* 企业 / 合作机构小图标：紧贴名称，不额外增加卡片感 */
+.org-logo {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: 1.35em;
+  height: 1.35em;
+  margin-right: 0.25em;
+  border-radius: 4px;
+  background-color: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 0 0 1px rgba(127, 127, 127, 0.16);
+  vertical-align: -0.3em;
+}
+
+.org-logo::before {
+  content: "";
+  display: block;
+  width: 82%;
+  height: 82%;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+.org-logo--oceanbase::before {
+  background-image: url("../img/logos/oceanbase.png");
+}
+
+.org-logo--ant::before {
+  background-image: url("../img/logos/ant.png");
+}
+
+.org-logo--huawei {
+  width: 1.75em;
+}
+
+.org-logo--huawei::before {
+  width: 94%;
+  height: 94%;
+  background-image: url("../img/logos/huawei.png");
+}
+
+.org-logo--tencent::before {
+  background-image: url("../img/logos/tencent.png");
+}
+
+.org-logo--pingcap::before {
+  background-image: url("../img/logos/pingcap.png");
+}
+
+.org-logo--bytedance::before {
+  background-image: url("../img/logos/bytedance.png");
+}
+
+.org-logo--kingbase {
+  width: 2.6em;
+}
+
+.org-logo--kingbase::before {
+  width: 92%;
+  height: 70%;
+  background-image: url("../img/logos/kingbase.png");
+}
+
+html[data-theme="dark"] .org-logo {
+  background-color: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.18);
+}
+
 /* WAITING FOR MORE：作为「在投 / 在修」状态卡突出显示 */
 .pub--soon {
   margin-top: 0.7em;

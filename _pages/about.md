@@ -49,7 +49,7 @@ I love badminton🏸, basketball🏀, calligraphy🖊, singing🎤 and piano🎹
   <span class="pub-body">
     <span class="pub-title">Metis: Revisiting Workload-Aware Multidimensional Histograms for Cardinality Estimation.</span>
     <span class="pub-authors">Xuhua Huang, Xinyu Xiang, <b>Zirui Hu</b>, et al.</span>
-    <span class="pub-meta">CCF-A Conference · Histogram-based Cardinality Estimation · with OceanBase, Ant Group</span>
+    <span class="pub-meta">CCF-A Conference · Histogram-based Cardinality Estimation · with <span class="org-logo org-logo--oceanbase" role="img" aria-label="OceanBase"></span>OceanBase, <span class="org-logo org-logo--ant" role="img" aria-label="Ant Group"></span>Ant Group</span>
   </span>
 </li>
 
@@ -58,7 +58,7 @@ I love badminton🏸, basketball🏀, calligraphy🖊, singing🎤 and piano🎹
   <span class="pub-body">
     <span class="pub-title">Setoka: A Benchmark for Hierarchical User Understanding in Personalized Agents over Heterogeneous Data.</span>
     <span class="pub-authors">Lingyang Zeng, Guangze Chen, Kaichen Yu, Zhicheng Pan, Siyang Weng, <b>Zirui Hu</b>, et al.</span>
-    <span class="pub-meta">Preprint · Agent Memory, Benchmark · with Huawei</span>
+    <span class="pub-meta">Preprint · Agent Memory, Benchmark · with <span class="org-logo org-logo--huawei" role="img" aria-label="Huawei"></span>Huawei</span>
   </span>
 </li>
 
@@ -67,7 +67,7 @@ I love badminton🏸, basketball🏀, calligraphy🖊, singing🎤 and piano🎹
   <span class="pub-body">
     <span class="pub-title">Vodka: Rethink Benchmarking Philosophy in HTAP Systems.</span>
     <span class="pub-authors"><b>Zirui Hu</b>, et al.</span>
-    <span class="pub-meta">CCF-A Conference · HTAP System, Benchmark · with OceanBase, Ant Group</span>
+    <span class="pub-meta">CCF-A Conference · HTAP System, Benchmark · with <span class="org-logo org-logo--oceanbase" role="img" aria-label="OceanBase"></span>OceanBase, <span class="org-logo org-logo--ant" role="img" aria-label="Ant Group"></span>Ant Group</span>
   </span>
 </li>
 
@@ -76,7 +76,7 @@ I love badminton🏸, basketball🏀, calligraphy🖊, singing🎤 and piano🎹
   <span class="pub-body">
     <span class="pub-title">Pisco: An Isolation Bug Case Reduction and Deduplication Framework.</span>
     <span class="pub-authors">Siyang Weng, Hongyu Yang, <b>Zirui Hu</b>, et al.</span>
-    <span class="pub-meta">CCF-A Conference · Transactional Bug · with Tencent Inc.</span>
+    <span class="pub-meta">CCF-A Conference · Transactional Bug · with <span class="org-logo org-logo--tencent" role="img" aria-label="Tencent"></span>Tencent Inc.</span>
   </span>
 </li>
 
@@ -85,7 +85,7 @@ I love badminton🏸, basketball🏀, calligraphy🖊, singing🎤 and piano🎹
   <span class="pub-body">
     <span class="pub-title">A High-Performance Black-Box Bug-Finding Tool for Database Isolation Levels.</span>
     <span class="pub-authors">Siyang Weng, Keqiang Li, <b>Zirui Hu</b>, et al.</span>
-    <span class="pub-meta">CCF-A Journal · Isolation Level, Verification · with Kingbase</span>
+    <span class="pub-meta">CCF-A Journal · Isolation Level, Verification · with <span class="org-logo org-logo--kingbase" role="img" aria-label="Kingbase"></span>Kingbase</span>
   </span>
 </li>
 
@@ -94,7 +94,7 @@ I love badminton🏸, basketball🏀, calligraphy🖊, singing🎤 and piano🎹
   <span class="pub-body">
     <span class="pub-title">Survey on Multimodel and Multimodal Database Query Processing.</span>
     <span class="pub-authors">Lingyang Zeng, Xuhua Huang, Hongyu Yang, Siyang Weng, <b>Zirui Hu</b>, et al.</span>
-    <span class="pub-meta">CCF-A Journal · Multimodal Query Processing · with Kingbase</span>
+    <span class="pub-meta">CCF-A Journal · Multimodal Query Processing · with <span class="org-logo org-logo--kingbase" role="img" aria-label="Kingbase"></span>Kingbase</span>
   </span>
 </li>
 
@@ -103,7 +103,7 @@ I love badminton🏸, basketball🏀, calligraphy🖊, singing🎤 and piano🎹
   <span class="pub-body">
     <span class="pub-title">Memory-Aware Query Optimization.</span>
     <span class="pub-authors">Haopu Dong, <b>Zirui Hu</b>, et al.</span>
-    <span class="pub-meta">CCF-C Conference · Query Optimization · with Kingbase</span>
+    <span class="pub-meta">CCF-C Conference · Query Optimization · with <span class="org-logo org-logo--kingbase" role="img" aria-label="Kingbase"></span>Kingbase</span>
   </span>
 </li>
 
@@ -112,7 +112,7 @@ I love badminton🏸, basketball🏀, calligraphy🖊, singing🎤 and piano🎹
   <span class="pub-body">
     <span class="pub-title">A Query-Aware Enormous Database Generator For System Performance Evaluation.</span>
     <span class="pub-authors">Xuhua Huang, <b>Zirui Hu</b>, et al.</span>
-    <span class="pub-meta">CCF-A · Synthetic Data Generation · with OceanBase, Ant Group</span>
+    <span class="pub-meta">CCF-A · Synthetic Data Generation · with <span class="org-logo org-logo--oceanbase" role="img" aria-label="OceanBase"></span>OceanBase, <span class="org-logo org-logo--ant" role="img" aria-label="Ant Group"></span>Ant Group</span>
   </span>
 </li>
 
@@ -124,7 +124,7 @@ I love badminton🏸, basketball🏀, calligraphy🖊, singing🎤 and piano🎹
   <span class="pub-body">
     <span class="pub-title">Artemis: A Customizable Workload Generation Toolkit for Benchmarking Cardinality Estimation.</span>
     <span class="pub-authors"><b>Zirui Hu</b>, et al.</span>
-    <span class="pub-meta">CCF-A Conference · Cardinality Estimation, Benchmark · with OceanBase, Ant Group</span>
+    <span class="pub-meta">CCF-A Conference · Cardinality Estimation, Benchmark · with <span class="org-logo org-logo--oceanbase" role="img" aria-label="OceanBase"></span>OceanBase, <span class="org-logo org-logo--ant" role="img" aria-label="Ant Group"></span>Ant Group</span>
   </span>
 </li>
 
@@ -151,7 +151,7 @@ I love badminton🏸, basketball🏀, calligraphy🖊, singing🎤 and piano🎹
   <span class="pub-body">
     <span class="pub-title">Touchstone+: Query Aware Database Generation for Match Operators.</span>
     <span class="pub-authors">Hao Li, Qingshuai Wang, <b>Zirui Hu</b>, et al.</span>
-    <span class="pub-meta">CCF-B Conference · Synthetic Data Generation · with OceanBase, Ant Group</span>
+    <span class="pub-meta">CCF-B Conference · Synthetic Data Generation · with <span class="org-logo org-logo--oceanbase" role="img" aria-label="OceanBase"></span>OceanBase, <span class="org-logo org-logo--ant" role="img" aria-label="Ant Group"></span>Ant Group</span>
   </span>
 </li>
 
@@ -169,7 +169,7 @@ I love badminton🏸, basketball🏀, calligraphy🖊, singing🎤 and piano🎹
   <span class="pub-body">
     <span class="pub-title">The Benchmarking Ability of HTAP Benchmarks.</span>
     <span class="pub-authors">Siyang Weng, Rong Yu, Qingshuai Wang, <b>Zirui Hu</b>, et al.</span>
-    <span class="pub-meta">CCF-A CN Journal · HTAP Benchmark · with OceanBase, Ant Group; Huawei</span>
+    <span class="pub-meta">CCF-A CN Journal · HTAP Benchmark · with <span class="org-logo org-logo--oceanbase" role="img" aria-label="OceanBase"></span>OceanBase, <span class="org-logo org-logo--ant" role="img" aria-label="Ant Group"></span>Ant Group; <span class="org-logo org-logo--huawei" role="img" aria-label="Huawei"></span>Huawei</span>
   </span>
 </li>
 
@@ -221,13 +221,13 @@ I love badminton🏸, basketball🏀, calligraphy🖊, singing🎤 and piano🎹
 
 🏦 Internship
 ======
-- Tencent, Research Intern of Storage Engine Group at TEG, Rhino Bird Elite Talent Program, Shenzhen & Shanghai China (2025.09-2026.09, Mentor: Summer Wu, [Yuxing Chen](https://axingguchen.github.io/)).
+- <span class="org-logo org-logo--tencent" role="img" aria-label="Tencent"></span>Tencent, Research Intern of Storage Engine Group at TEG, Rhino Bird Elite Talent Program, Shenzhen & Shanghai China (2025.09-2026.09, Mentor: Summer Wu, [Yuxing Chen](https://axingguchen.github.io/)).
 
 🎙 Invited Talks
 ======
 - IEEE International Conference on Data Engineering (ICDE) (Theme: Mirage: Generating Enormous Databases for Complex Workloads, [PPT](https://drive.google.com/file/d/1d6l-DYOa3F9f7QUvvktf0fxUx5zOyZHe/view?usp=sharing)) @ Utrecht Netherland, 2024 Summer. 
-- PingCAP TiDB Talent Plan Tutor (Theme: Learned-based Cardinality/Cost Estimation, [PPT](None)) @ Shanghai China, 2022 Winter.
-- Bytedance ByteHouse technical session (Theme: Query-aware Data Generation, [PPT](None)) @ Shanghai China, 2025 Summer.
+- <span class="org-logo org-logo--pingcap" role="img" aria-label="PingCAP"></span>PingCAP TiDB Talent Plan Tutor (Theme: Learned-based Cardinality/Cost Estimation, [PPT](None)) @ Shanghai China, 2022 Winter.
+- <span class="org-logo org-logo--bytedance" role="img" aria-label="ByteDance"></span>ByteDance ByteHouse technical session (Theme: Query-aware Data Generation, [PPT](None)) @ Shanghai China, 2025 Summer.
 
 📚 Teaching Experience
 ======
