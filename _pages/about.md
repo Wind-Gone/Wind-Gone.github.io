@@ -42,7 +42,7 @@ I love badminton🏸, basketball🏀, calligraphy🖊, singing🎤 and piano🎹
   - Griffin (To Submit in CCF-A Conference)
   - Panacea (To Submit in CCF-A Conference)
 
-🎖 Selected Awards
+<!-- 🎖 Selected Awards
 ======
 1. 2026 Tencent Rhino Bird Elite Talent Program **Outstanding Scholarship**
 2. 2026 **Outstanding Communist Youth League Member** in School of Data Science and Engineering of ECNU
@@ -61,13 +61,13 @@ I love badminton🏸, basketball🏀, calligraphy🖊, singing🎤 and piano🎹
 15. 2020 **Excellent Student** of ByteDance FeiShu Training Camp
 16. 2020 **Third Prize** in the National College Student Information Security Competition's Innovation and Practice Ability Contest
 17. 2019-2021 **First-Class Scholarship** in School of Software and Engineering of ECNU (Twice)
-18. 2018-2021 **Outstanding Student** in School of Software and Engineering of ECNU (Three Times)
+18. 2018-2021 **Outstanding Student** in School of Software and Engineering of ECNU (Three Times) -->
 
 🏦 Internship
 ======
 - Tencent, Research Intern of Storage Engine Group at TEG, Rhino Bird Elite Talent Program, Shenzhen & Shanghai China (2025.09-2026.09, Mentor: Summer Wu, [Yuxing Chen](https://axingguchen.github.io/)).
 
-🎙 Invited Talks
+<!-- 🎙 Invited Talks
 ======
 - IEEE International Conference on Data Engineering (ICDE) (Theme: Mirage: Generating Enormous Databases for Complex Workloads, [PPT](https://drive.google.com/file/d/1d6l-DYOa3F9f7QUvvktf0fxUx5zOyZHe/view?usp=sharing)) @ Utrecht Netherland, 2024 Summer. 
 - PingCAP TiDB Talent Plan Tutor (Theme: Learned-based Cardinality/Cost Estimation, [PPT](None)) @ Shanghai China, 2022 Winter.
@@ -76,13 +76,13 @@ I love badminton🏸, basketball🏀, calligraphy🖊, singing🎤 and piano🎹
 📚 Teaching Experience
 ======
 - Teaching Assistant of Natural Language Processing @ Shanghai ECNU DaSE, 2024 Spring[![](https://img.shields.io/github/stars/Wind-Gone/2024spring-dase-nlp?style=social&label=Code+Stars)](https://github.com/Wind-Gone/2024spring-dase-nlp).
-- Teaching Assistant of Volunteer Teaching Summer Camp @ Jiangxi Shangrao Lingxi Lingzhang Primary School, 2019 Spring.
+- Teaching Assistant of Volunteer Teaching Summer Camp @ Jiangxi Shangrao Lingxi Lingzhang Primary School, 2019 Spring. -->
 
 📮 Academic Services
 ======
 - Program Committee Member, ACM International Conference on Web Search and Data Mining (WSDM 2027, CCF-B)
 
-📑 Interesting Paper Sharing
+<!-- 📑 Interesting Paper Sharing
 ======
 1. Retrofitting High Availability Mechanism to Tame Hybrid Transaction/Analytical Processing. 2021 OSDI, Theme: HTAP System, [PDF](https://www.usenix.org/system/files/osdi21-shen.pdf), [PPT](https://drive.google.com/file/d/1i6pmXBc1WdhZRkaizX-6G-WOZlElf-VU/view).
 2. Are We Ready For Learned Cardinality Estimation? 2021 VLDB, Theme: AI4Cardinality Estimation, [PDF](https://www.vldb.org/pvldb/vol14/p1640-wang.pdf), [PPT](https://drive.google.com/file/d/1F8twJ03I1OLef80c4g5oe5yeZqe2iFKX/view?usp=drive_open&edoph=true).
@@ -95,7 +95,7 @@ I love badminton🏸, basketball🏀, calligraphy🖊, singing🎤 and piano🎹
 9. Constant Optimization Driven Database System Testing. 2025 SIGMOD, Theme: Functional Bug Detection, [PDF](https://dl.acm.org/doi/pdf/10.1145/3709674), [PPT](https://drive.google.com/drive/folders/1kOWcLKef_75lYUnFiKgFhJQyaaNbXrXp?dmr=1&ec=wgc-drive-globalnav-goto).
 10. TXSQL: Lock Optimizations Towards High Contented Workloads. 2025 SIGMOD, Theme: Lock Optimization in Hotspot, [PDF](https://dl.acm.org/doi/epdf/10.1145/3722212.3724457), [PPT](https://drive.google.com/drive/folders/1kOWcLKef_75lYUnFiKgFhJQyaaNbXrXp).
 
-> Please note, these PowerPoints are intended solely for personal learning purposes. All papers discussed here are authored by others, not by us. If you have any detailed questions or would like to explore the research further, please refer to the original authors of the respective papers. If there are any errors or omissions, your understanding is appreciated! More papers can be found in this [repo](https://github.com/DBHammer/PaperDiscussion) [![](https://img.shields.io/github/stars/DBHammer/PaperDiscussion?style=social&label=Code+Stars)](https://github.com/DBHammer/PaperDiscussion).
+> Please note, these PowerPoints are intended solely for personal learning purposes. All papers discussed here are authored by others, not by us. If you have any detailed questions or would like to explore the research further, please refer to the original authors of the respective papers. If there are any errors or omissions, your understanding is appreciated! More papers can be found in this [repo](https://github.com/DBHammer/PaperDiscussion) [![](https://img.shields.io/github/stars/DBHammer/PaperDiscussion?style=social&label=Code+Stars)](https://github.com/DBHammer/PaperDiscussion). -->
 
 🪐 Kind Visitors
 ======

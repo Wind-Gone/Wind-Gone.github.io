@@ -42,7 +42,7 @@ redirect_from:
   - Griffin (To Submit in CCF-A 会议)
   - Panacea (To Submit in CCF-A 会议)
 
-🎖 荣誉
+<!-- 🎖 荣誉
 ======
 1. 2026 腾讯犀牛鸟精英人才计划**优秀奖学金**
 2. 2026 华东师范大学数据工程与科学学院**优秀共青团员**
@@ -61,13 +61,13 @@ redirect_from:
 15. 2020 字节跳动飞书前端训练营**优秀营员**
 16. 2020 全国大学生信息安全竞赛创新实践能力赛**全国三等奖**
 17. 2019-2021 两届华东师范大学软件工程学院**一等奖学金**
-18. 2018-2021 三届华东师范大学软件工程学院**优秀学生**
+18. 2018-2021 三届华东师范大学软件工程学院**优秀学生** -->
 
 🏦 实习
 ======
 - 腾讯, TEG数据库研发部存储引擎组实习生, 腾讯犀牛鸟精英人才计划, 深圳 & 上海 中国 (2025.09-2026.09, 导师: Summer Wu, [Yuxing Chen](https://axingguchen.github.io/)).
   
-🎙 受邀讲座
+<!-- 🎙 受邀讲座
 ======
 - IEEE International Conference on Data Engineering (ICDE) (主题: Mirage: Generating Enormous Databases for Complex Workloads, [PPT](https://drive.google.com/file/d/1d6l-DYOa3F9f7QUvvktf0fxUx5zOyZHe/view?usp=sharing)) @ 乌特勒支 荷兰, 2024 夏.
 - 平凯星辰 TiDB 人才计划导师 (主题: 基于学习的基数预估/代价计算, [PPT]()) @ 上海 中国, 2022 冬.
@@ -76,13 +76,13 @@ redirect_from:
 📚 教学经历
 ======
 - 华东师范大学数据科学与工程学院《自然语言处理》课程助教，2024 年春季学期 
-- 江西省上饶市灵溪镇灵樟小学暑期支教夏令营助教，2019 年
+- 江西省上饶市灵溪镇灵樟小学暑期支教夏令营助教，2019 年 -->
 
 📮 学术服务
 ======
 - ACM 国际网络搜索与数据挖掘大会（WSDM 2027，CCF-B）程序委员会委员
 
-📑 组会论文分享
+<!-- 📑 组会论文分享
 ======
 1. Retrofitting High Availability Mechanism to Tame Hybrid Transaction/Analytical Processing. 2021 OSDI, 主题: HTAP 系统, [PDF](https://www.usenix.org/system/files/osdi21-shen.pdf), [PPT](https://drive.google.com/file/d/1i6pmXBc1WdhZRkaizX-6G-WOZlElf-VU/view).
 2. Are We Ready For Learned Cardinality Estimation? 2021 VLDB, 主题: AI4基数预估, [PDF](https://www.vldb.org/pvldb/vol14/p1640-wang.pdf), [PPT](https://drive.google.com/file/d/1F8twJ03I1OLef80c4g5oe5yeZqe2iFKX/view?usp=drive_open&edoph=true).
@@ -95,7 +95,7 @@ redirect_from:
 9. Constant Optimization Driven Database System Testing. 2025 SIGMOD, 主题: 功能故障检测, [PDF](https://dl.acm.org/doi/pdf/10.1145/3709674), [PPT](https://drive.google.com/drive/folders/1kOWcLKef_75lYUnFiKgFhJQyaaNbXrXp?dmr=1&ec=wgc-drive-globalnav-goto).
 10. TXSQL: Lock Optimizations Towards High Contented Workloads. 2025 SIGMOD, 主题: 热点锁优化, [PDF](https://dl.acm.org/doi/epdf/10.1145/3722212.3724457), [PPT](https://drive.google.com/drive/folders/1kOWcLKef_75lYUnFiKgFhJQyaaNbXrXp).
 
-> 请注意，本 ppt 仅限于个人学习所用。同时该批论文是拜读他人论文的学习记录，如果有细节的问题麻烦联系原文的作者。如有纰漏还望见谅！更多的内容存放在实验室的[仓库](https://github.com/DBHammer/PaperDiscussion)[![](https://img.shields.io/github/stars/DBHammer/PaperDiscussion?style=social&label=Code+Stars)](https://github.com/DBHammer/PaperDiscussion).
+> 请注意，本 ppt 仅限于个人学习所用。同时该批论文是拜读他人论文的学习记录，如果有细节的问题麻烦联系原文的作者。如有纰漏还望见谅！更多的内容存放在实验室的[仓库](https://github.com/DBHammer/PaperDiscussion)[![](https://img.shields.io/github/stars/DBHammer/PaperDiscussion?style=social&label=Code+Stars)](https://github.com/DBHammer/PaperDiscussion). -->
 
 
 🪐 亲爱的游客
