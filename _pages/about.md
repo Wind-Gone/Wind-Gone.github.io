@@ -53,6 +53,144 @@ I love badminton🏸, basketball🏀, calligraphy🖊, singing🎤 and piano🎹
   </span>
 </li>
 
+<li class="pub">
+  <span class="pub-venue" style="color:#0aa87a">arXiv'26</span>
+  <span class="pub-body">
+    <span class="pub-title">Setoka: A Benchmark for Hierarchical User Understanding in Personalized Agents over Heterogeneous Data.</span>
+    <span class="pub-authors">Lingyang Zeng, Guangze Chen, Kaichen Yu, Zhicheng Pan, Siyang Weng, <b>Zirui Hu</b>, et al.</span>
+    <span class="pub-meta">Preprint · Agent Memory, Benchmark · with <span class="org-logo org-logo--huawei" role="img" aria-label="Huawei"></span>Huawei</span>
+  </span>
+</li>
+
+<li class="pub">
+  <span class="pub-venue" style="color:#FF1493">VLDB'26</span>
+  <span class="pub-body">
+    <span class="pub-title">Vodka: Rethink Benchmarking Philosophy in HTAP Systems.</span>
+    <span class="pub-authors"><b>Zirui Hu</b>, et al.</span>
+    <span class="pub-meta">CCF-A Conference · HTAP System, Benchmark · with <span class="org-logo org-logo--oceanbase" role="img" aria-label="OceanBase"></span>OceanBase, <span class="org-logo org-logo--ant" role="img" aria-label="Ant Group"></span>Ant Group</span>
+  </span>
+</li>
+
+<li class="pub">
+  <span class="pub-venue" style="color:#FF1493">VLDB'26</span>
+  <span class="pub-body">
+    <span class="pub-title">Pisco: An Isolation Bug Case Reduction and Deduplication Framework.</span>
+    <span class="pub-authors">Siyang Weng, Hongyu Yang, <b>Zirui Hu</b>, et al.</span>
+    <span class="pub-meta">CCF-A Conference · Transactional Bug · with <span class="org-logo org-logo--tencent" role="img" aria-label="Tencent"></span>Tencent Inc.</span>
+  </span>
+</li>
+
+<li class="pub">
+  <span class="pub-venue" style="color:#a89500">TKDE'26</span>
+  <span class="pub-body">
+    <span class="pub-title">A High-Performance Black-Box Bug-Finding Tool for Database Isolation Levels.</span>
+    <span class="pub-authors">Siyang Weng, Keqiang Li, <b>Zirui Hu</b>, et al.</span>
+    <span class="pub-meta">CCF-A Journal · Isolation Level, Verification · with <span class="org-logo org-logo--kingbase" role="img" aria-label="Kingbase"></span>Kingbase</span>
+  </span>
+</li>
+
+<li class="pub">
+  <span class="pub-venue" style="color:#0093b5">Journal of Software'26</span>
+  <span class="pub-body">
+    <span class="pub-title">Survey on Multimodel and Multimodal Database Query Processing.</span>
+    <span class="pub-authors">Lingyang Zeng, Xuhua Huang, Hongyu Yang, Siyang Weng, <b>Zirui Hu</b>, et al.</span>
+    <span class="pub-meta">CCF-A Journal · Multimodal Query Processing · with <span class="org-logo org-logo--kingbase" role="img" aria-label="Kingbase"></span>Kingbase</span>
+  </span>
+</li>
+
+<li class="pub">
+  <span class="pub-venue" style="color:#2525CD">BigData'25</span>
+  <span class="pub-body">
+    <span class="pub-title">Memory-Aware Query Optimization.</span>
+    <span class="pub-authors">Haopu Dong, <b>Zirui Hu</b>, et al.</span>
+    <span class="pub-meta">CCF-C Conference · Query Optimization · with <span class="org-logo org-logo--kingbase" role="img" aria-label="Kingbase"></span>Kingbase</span>
+  </span>
+</li>
+
+<li class="pub">
+  <span class="pub-venue" style="color:#FF4500">SIGMOD'25</span>
+  <span class="pub-body">
+    <span class="pub-title">A Query-Aware Enormous Database Generator For System Performance Evaluation.</span>
+    <span class="pub-authors">Xuhua Huang, <b>Zirui Hu</b>, et al.</span>
+    <span class="pub-meta">CCF-A · Synthetic Data Generation · with <span class="org-logo org-logo--oceanbase" role="img" aria-label="OceanBase"></span>OceanBase, <span class="org-logo org-logo--ant" role="img" aria-label="Ant Group"></span>Ant Group</span>
+  </span>
+</li>
+
+<li class="pub">
+  <span class="pub-venues">
+    <span class="pub-venue" style="color:#008000">ICDE'25</span>
+    <span class="pub-venue" style="color:#0aa87a">NDBC'25</span>
+  </span>
+  <span class="pub-body">
+    <span class="pub-title">Artemis: A Customizable Workload Generation Toolkit for Benchmarking Cardinality Estimation.</span>
+    <span class="pub-authors"><b>Zirui Hu</b>, et al.</span>
+    <span class="pub-meta">CCF-A Conference · Cardinality Estimation, Benchmark · with <span class="org-logo org-logo--oceanbase" role="img" aria-label="OceanBase"></span>OceanBase, <span class="org-logo org-logo--ant" role="img" aria-label="Ant Group"></span>Ant Group</span>
+  </span>
+</li>
+
+<li class="pub">
+  <span class="pub-venue" style="color:#008000">ICDE'25</span>
+  <span class="pub-body">
+    <span class="pub-title">Rabbit: Retrieval-Augmented Generation Enables Better Automatic Database Knob Tuning.</span>
+    <span class="pub-authors">Wenwen Sun#, Zhicheng Pan#, <b>Zirui Hu</b>, et al.</span>
+    <span class="pub-meta">CCF-A Conference · AI4DB, LLM Application, Database Tuning</span>
+  </span>
+</li>
+
+<li class="pub">
+  <span class="pub-venue" style="color:#008000">ICDE'24</span>
+  <span class="pub-body">
+    <span class="pub-title">Mirage: Generating Enormous Databases for Complex Workloads.</span>
+    <span class="pub-authors">Qingshuai Wang, Hao Li, <b>Zirui Hu</b>, et al.</span>
+    <span class="pub-meta">CCF-A Conference · Synthetic Data Generation</span>
+  </span>
+</li>
+
+<li class="pub">
+  <span class="pub-venue" style="color:#e07b00">DASFAA'24</span>
+  <span class="pub-body">
+    <span class="pub-title">Touchstone+: Query Aware Database Generation for Match Operators.</span>
+    <span class="pub-authors">Hao Li, Qingshuai Wang, <b>Zirui Hu</b>, et al.</span>
+    <span class="pub-meta">CCF-B Conference · Synthetic Data Generation · with <span class="org-logo org-logo--oceanbase" role="img" aria-label="OceanBase"></span>OceanBase, <span class="org-logo org-logo--ant" role="img" aria-label="Ant Group"></span>Ant Group</span>
+  </span>
+</li>
+
+<li class="pub">
+  <span class="pub-venue" style="color:#7B68EE">Digital Economy &amp; Sustainable Development'24</span>
+  <span class="pub-body">
+    <span class="pub-title">Determinants of Successful Mergers and Acquisitions in China: Evidence from Machine Learning.</span>
+    <span class="pub-authors">Shengdi Zhou, Faqin Lan, <b>Zirui Hu</b>, et al.</span>
+    <span class="pub-meta">Economics · Journal · AI4Finance</span>
+  </span>
+</li>
+
+<li class="pub">
+  <span class="pub-venue" style="color:#0093b5">Journal of Software'24</span>
+  <span class="pub-body">
+    <span class="pub-title">The Benchmarking Ability of HTAP Benchmarks.</span>
+    <span class="pub-authors">Siyang Weng, Rong Yu, Qingshuai Wang, <b>Zirui Hu</b>, et al.</span>
+    <span class="pub-meta">CCF-A CN Journal · HTAP Benchmark · with <span class="org-logo org-logo--oceanbase" role="img" aria-label="OceanBase"></span>OceanBase, <span class="org-logo org-logo--ant" role="img" aria-label="Ant Group"></span>Ant Group; <span class="org-logo org-logo--huawei" role="img" aria-label="Huawei"></span>Huawei</span>
+  </span>
+</li>
+
+<li class="pub">
+  <span class="pub-venue" style="color:#0093b5">Journal of Software'23</span>
+  <span class="pub-body">
+    <span class="pub-title">Data Sharing Model and Optimization Strategies in HTAP Database Systems.</span>
+    <span class="pub-authors"><b>Zirui Hu</b>, et al.</span>
+    <span class="pub-meta">CCF-A CN Journal · HTAP System</span>
+  </span>
+</li>
+
+<li class="pub pub--soon">
+  <span class="pub-venue pub-venue--soon">WAITING FOR MORE</span>
+  <span class="pub-body">
+    <span class="pub-meta">Conference Extension (CCF-B Journal major revision) · TDSQL (CCF-A Conference under review) · Griffin (CCF-A Conference under review) · Panacea (To Submit in CCF-A Conference) · VecPat (CCF-A Conference under review)</span>
+  </span>
+</li>
+
+</ul>
+
 <!-- 🎖 Selected Awards
 ======
 
@@ -66,7 +204,6 @@ I love badminton🏸, basketball🏀, calligraphy🖊, singing🎤 and piano🎹
 8. 2023 [PanGu Enterprise Second-class Scholarship](https://mp.weixin.qq.com/s/MhauFCIg94yMD_GfFSXlvg) in School of Data Science and Engineering of ECNU
 9. 2023 **Excellent Student** in ECNU DaSE Summer School (Theme: Data Systems in the Intelligent Era)
 10. 2022 [VLDB Summer School **First Prize Excellent Student & Active Participation Award**](https://github.com/Wind-Gone/VLDBSS2022-ECNU-DaSE)[![](https://img.shields.io/github/stars/Wind-Gone/VLDBSS2022-ECNU-DaSE?style=social&label=Code+Stars)](https://github.com/Wind-Gone/VLDBSS2022-ECNU-DaSE)
-<<<<<<< HEAD
 11. 2022 Yangtze River Delta Fintech Global Challenge **College Student Innovation Award**
 12. 2022 [**Outstanding Graduate** of Shanghai Province](https://www.ecnu.edu.cn/info/1094/60826.htm)
 13. 2021 **Second prize** in China College Student Computer Design Competition
@@ -110,7 +247,6 @@ I love badminton🏸, basketball🏀, calligraphy🖊, singing🎤 and piano🎹
 
 > Please note, these PowerPoints are intended solely for personal learning purposes. All papers discussed here are authored by others, not by us. If you have any detailed questions or would like to explore the research further, please refer to the original authors of the respective papers. If there are any errors or omissions, your understanding is appreciated! More papers can be found in this [repo](https://github.com/DBHammer/PaperDiscussion) [![](https://img.shields.io/github/stars/DBHammer/PaperDiscussion?style=social&label=Code+Stars)](https://github.com/DBHammer/PaperDiscussion). -->
 
-=======
 🪐 Kind Visitors
 ======
 
