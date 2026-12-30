@@ -95,7 +95,6 @@ I love badminton🏸, basketball🏀, calligraphy🖊, singing🎤 and piano🎹
 ======
 - Program Committee Member, ACM International Conference on Web Search and Data Mining (WSDM 2027, CCF-B)
 
-<<<<<<< HEAD
 <!-- 📑 Interesting Paper Sharing
 ======
 1. Retrofitting High Availability Mechanism to Tame Hybrid Transaction/Analytical Processing. 2021 OSDI, Theme: HTAP System, [PDF](https://www.usenix.org/system/files/osdi21-shen.pdf), [PPT](https://drive.google.com/file/d/1i6pmXBc1WdhZRkaizX-6G-WOZlElf-VU/view).
@@ -112,7 +111,6 @@ I love badminton🏸, basketball🏀, calligraphy🖊, singing🎤 and piano🎹
 > Please note, these PowerPoints are intended solely for personal learning purposes. All papers discussed here are authored by others, not by us. If you have any detailed questions or would like to explore the research further, please refer to the original authors of the respective papers. If there are any errors or omissions, your understanding is appreciated! More papers can be found in this [repo](https://github.com/DBHammer/PaperDiscussion) [![](https://img.shields.io/github/stars/DBHammer/PaperDiscussion?style=social&label=Code+Stars)](https://github.com/DBHammer/PaperDiscussion). -->
 
 =======
->>>>>>> refs/remotes/origin/master
 🪐 Kind Visitors
 ======
 
