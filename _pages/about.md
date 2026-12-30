@@ -7,12 +7,34 @@ redirect_from:
   - /about/
   - /about.html
 ---
-I am Hu Zirui 胡梓锐 (2001.02), received my B.Eng. degree (2018 - 2022) from [Software Engineering College](https://www.sei.ecnu.edu.cn/) and [Department of Chinese Language and Literature](https://zhwx.ecnu.edu.cn/) of [East China Normal University](https://www.ecnu.edu.cn/) in 2022.
-I am a Fifth-Year PhD student advised by Prof. [Rong Zhang](https://dblp.org/pid/13/5366-2.html) and co-advised by Prof. [Xuan Zhou](https://xuanzhouhub.github.io/xuanzhouhub/), [Chengcheng Yang](https://ychengc.github.io/), and [Peng Cai](https://scholar.google.com/citations?user=NEwtleUAAAAJ&hl=en) at [School of Data Science and Engineering](https://dase.ecnu.edu.cn/) (DaSE) of East China Normal University (2022.09 - 2027.06 in theroy).
+<div class="wg-hero">
+  <div class="wg-hero__role">
+    <span class="wg-hero__dot"></span>
+    <span class="wg-typed" data-text="PhD Student @ ECNU DaSE · Database Kernel · HTAP · Benchmarking">PhD Student @ ECNU DaSE · Database Kernel · HTAP · Benchmarking</span>
+  </div>
+  <p class="wg-hero__desc">Research on database kernel technology — HTAP system optimization, database benchmarking, and LLM infrastructure. Always open to discussions and collaborations.</p>
+  <div class="wg-hero__tags">
+    <span>HTAP Databases</span>
+    <span>Cardinality Estimation</span>
+    <span>Database Benchmarking</span>
+    <span>AI4DB</span>
+    <span>Bug Detection</span>
+    <span>LLM Infra</span>
+  </div>
+  <div class="wg-hero__actions">
+    <a class="wg-btn wg-btn--primary" href="mailto:zrhu@stu.ecnu.edu.cn"><i class="fas fa-fw fa-envelope"></i> Email</a>
+    <a class="wg-btn" href="https://scholar.google.com.hk/citations?user=nvQlr_0AAAAJ"><i class="ai ai-google-scholar"></i> Scholar</a>
+    <a class="wg-btn" href="https://github.com/Wind-Gone"><i class="fab fa-fw fa-github"></i> GitHub</a>
+    <a class="wg-btn" href="/year-archive/"><i class="fas fa-fw fa-pen"></i> Blog</a>
+  </div>
+</div>
 
-My research focuses on database kernel technology, especially for HTAP Database Systems Optimization and Database Benchmarking. I am actively exploring directions in LLM infrastructure and quantitative systems, and I would very much welcome opportunities for discussion and collaboration.
+I am Zirui Hu (pronounced roughly "tsuh-ray hoo") (2001.02), received my B.Eng. degree (2018 - 2022) from [Software Engineering College](https://www.sei.ecnu.edu.cn/) and [Department of Chinese Language and Literature](https://zhwx.ecnu.edu.cn/) of [East China Normal University](https://www.ecnu.edu.cn/) in 2022.
+I am a Fifth-Year PhD student advised by Prof. [Rong Zhang](https://dblp.org/pid/13/5366-2.html) and co-advised by Prof. [Xuan Zhou](https://xuanzhouhub.github.io/xuanzhouhub/) at [School of Data Science and Engineering](https://dase.ecnu.edu.cn/) (DaSE) of East China Normal University (2022.09 - 2027.06 in theory).
 
-I maintain curated paper lists for OLAP [![](https://img.shields.io/github/stars/Wind-Gone/awesome-olap-paper?style=social&label=Code+Stars)](https://github.com/Wind-Gone/OLAP-Paper) , AI4DB [![](https://img.shields.io/github/stars/Wind-Gone/awesome-ai4db-paper?style=social&label=Code+Stars)](https://github.com/Wind-Gone/Ai4DB-Paper) and cutting-edge industry practices [![](https://img.shields.io/github/stars/Wind-Gone/awesome-dbgiant-Industry-paper?style=social&label=Code+Stars)](https://github.com/Wind-Gone/awesome-dbgiant-Industry-paper) from leading tech giants such as Google, Amazon, Alibaba, and Huawei. These resources aim to keep researchers and practitioners up to date with the latest advancements in these fields.
+My research focuses on database kernel technology, especially for HTAP Database Systems Optimization and Database Benchmarking. I am actively exploring directions in Agentic Database (including agent memory and semantic query optimization) and LLM infrastructure, and I would very much welcome opportunities for discussion and collaboration.
+
+I maintain curated, searchable paper lists for **[OLAP](/papers/?repo=olap#paper-lists)**, **[AI4DB](/papers/?repo=ai4db#paper-lists)** and **[cutting-edge industry practices](/papers/?repo=industry#paper-lists)** from leading tech giants such as Google, Amazon, Alibaba, and Huawei. These resources aim to keep researchers and practitioners up to date with the latest advancements in these fields.
 
 I love badminton🏸, basketball🏀, calligraphy🖊, singing🎤 and piano🎹 in my spare time.
 
@@ -20,40 +42,31 @@ I love badminton🏸, basketball🏀, calligraphy🖊, singing🎤 and piano🎹
 ======
 > *All papers are listed in descending order by year (# indicates co-first authors).*
 
+<ul class="pub-list">
 
-- <span style="color: #FF1493; font-weight: bold;">[VLDB'27]</span> Metis: Revisiting Workload-Aware Multidimensional Histograms for Cardinality Estimation. Xuhua Huang, Xinyu Xiang, **Zirui Hu**, et al. (Computer Science, **CCF-A Conference**, Theme: Histogram-based Cardinality Estimation, Collaborate with OceanBase, Ant Group).
-- <span style="color:rgb(20, 255, 173); font-weight: bold;">[arXiv'26]</span> Setoka: A Benchmark for Hierarchical User Understanding in Personalized Agents over Heterogeneous Data. Lingyang Zeng, Guangze Chen, Kaichen Yu, Zhicheng Pan, Siyang Weng, **Zirui Hu**, et al. (Computer Science, Theme: Agent Memory, Benchmark, Collaborate with Huawei).
-- <span style="color: #FF1493; font-weight: bold;">[VLDB'26]</span> Vodka: Rethink Benchmarking Philosophy in HTAP Systems. **Zirui Hu**, et al. (Computer Science, **CCF-A Conference**, Theme: HTAP System, Benchmark, Collaborate with OceanBase, Ant Group).
-- <span style="color: #FF1493; font-weight: bold;">[VLDB'26]</span> Pisco: An Isolation Bug Case  Reduction and Deduplication Framework. Siyang Weng, Hongyu Yang, **Zirui Hu**, et al. (Computer Science, **CCF-A Conference**, Theme: Transactional Bug, Collaborate with Tencent Inc.).
-- <span style="color:hsl(60, 84.80%, 43.90%); font-weight: bold;">[TKDE'26]</span> A High-Performance Black-Box Bug-Finding Tool for Database Isolation Levels. Siyang Weng, Keqiang Li, **Zirui Hu**, et al. (Computer Science, **CCF-A Journal**, Theme: Isolation Level, Verification, Collaborate with Kingbase).
-- <span style="color: rgb(0, 221, 255); font-weight: bold;">[Journal of Software'26]</span> Survey on Multimodel and Multimodal Database Query Processing. Lingyang Zeng, Xuhua Huang, Hongyu Yang, Siyang Weng, **Zirui Hu**, Hailin He, Chengcheng Yang, Rong Zhang, Peng Cai, Xuan Zhou, Qiang Yin (Computer Science, **CCF-A Journal**, Theme: Multimodal Query Processing, Collaborate with Kingbase).
-- <span style="color:rgb(37, 37, 205); font-weight: bold;">[BigData'25]</span> Memory-Aware Query Optimization. Haopu Dong, **Zirui Hu**, et al. (Computer Science, **CCF-C Conference**, Theme: Query Optimization, Collaborate with Kingbase).
-- <span style="color: #FF4500; font-weight: bold;">[SIGMOD'25]</span> A Query-Aware Enormous Database Generator For System Performance Evaluation. Xuhua Huang, **Zirui Hu**, et al. (Computer Science, **CCF-A**, Theme: Synthetic Data Generation, Collaborate with OceanBase, Ant Group).
-- <span style="color: #008000; font-weight: bold;">[ICDE'25</span> & <span style="color:hsl(155, 94.30%, 41.00%); font-weight: bold;">NDBC'25]</span> Artemis: A Customizable Workload Generation Toolkit for Benchmarking Cardinality Estimation. **Zirui Hu**, et al. (Computer Science, **CCF-A Conference**, Theme: Cardinality Estimation, Benchmark, Collaborate with OceanBase, Ant Group).
-- <span style="color: #008000; font-weight: bold;">[ICDE'25]</span> Rabbit: Retrieval-Augmented Generation Enables Better Automatic Database Knob Tuning. Wenwen Sun#, Zhicheng Pan#, **Zirui Hu**, et al. (Computer Science, **CCF-A Conference**, Theme: AI4DB, LLM Application, Database Tuning).
-- <span style="color: #008000; font-weight: bold;">[ICDE'24]</span> Mirage: Generating Enormous Databases for Complex Workloads. Qingshuai Wang, Hao Li, **Zirui Hu**, et al. (Computer Science, **CCF-A Conference**, Theme: Synthetic Data Generation).
-- <span style="color: #FFA500; font-weight: bold;">[DASFAA'24]</span> Touchstone+ : Query Aware Database Generation for Match Operators. Hao Li, Qingshuai Wang, **Zirui Hu**, et al. (Computer Science, **CCF-B  Conference**, Theme: Synthetic Data Generation, Collaborate with OceanBase, Ant Group).
-- <span style="color: #7B68EE; font-weight: bold;">[Digital Economy and Sustainble Development'24]</span> Determinants of Successful Mergers and Acquisitions in China: Evidence from Machine Learning. Shengdi Zhou, Faqin Lan, **Zirui Hu**, et al. (Economics, **Journal**, Theme: AI4Finace).
-- <span style="color: rgb(0, 221, 255); font-weight: bold;">[Journal of Software'24]</span> The Benchmarking Ability of HTAP Benchmarks. Siyang Weng, Rong Yu, Qingshuai Wang, **Zirui Hu**, et al. (Computer Science, **CCF-A CN Journal**, Theme: HTAP Benchmark, Collaborate with OceanBase, Ant Group; Huawei).
-- <span style="color: rgb(0, 221, 255); font-weight: bold;">[Journal of Software'23]</span> Data Sharing Model and Optimization Strategies in HTAP Database Systems. **Zirui Hu**, et al. (Computer Science, **CCF-A CN Journal**, Theme: HTAP System).
-- WAITING FOR MORE ...
-  - Conference Extension (CCF-B Journal Major Revision)
-  - TDSQL (To Submit in CCF-A Conference)
-  - Griffin (To Submit in CCF-A Conference)
-  - Panacea (To Submit in CCF-A Conference)
+<li class="pub">
+  <span class="pub-venue" style="color:#FF1493">VLDB'27</span>
+  <span class="pub-body">
+    <span class="pub-title">Metis: Revisiting Workload-Aware Multidimensional Histograms for Cardinality Estimation.</span>
+    <span class="pub-authors">Xuhua Huang, Xinyu Xiang, <b>Zirui Hu</b>, et al.</span>
+    <span class="pub-meta">CCF-A Conference · Histogram-based Cardinality Estimation · with <span class="org-logo org-logo--oceanbase" role="img" aria-label="OceanBase"></span>OceanBase, <span class="org-logo org-logo--ant" role="img" aria-label="Ant Group"></span>Ant Group</span>
+  </span>
+</li>
 
 <!-- 🎖 Selected Awards
 ======
-1. 2026 Tencent Rhino Bird Elite Talent Program **Outstanding Scholarship**
-2. 2026 **Outstanding Communist Youth League Member** in School of Data Science and Engineering of ECNU
-3. 2025 **Huaxin Scholarship** in School of Computer Science and Technology of ECNU
-4. 2025 **Outstanding Student** in School of Data Science and Engineering of ECNU
-5. 2023 [Top 100 Benchmarks & Evaluation Achievements](https://www.benchcouncil.org/bench2023/index.html) of FICC
-6. 2023 [PanGu Enterprise Second-class Scholarship](https://mp.weixin.qq.com/s/MhauFCIg94yMD_GfFSXlvg) in School of Data Science and Engineering of ECNU
-7. 2023 **Excellent Student** in ECNU DaSE Summer School (Theme: Data Systems in the Intelligent Era)
-8. 2023 **Top 20** in the Order Matching System Competition of Ubiquant Investment Corp
-9. 2022 [**Second place** of the First OceanBase Database Contest](https://github.com/Wind-Gone/OceanBase-Contest-Miniob)[![](https://img.shields.io/github/stars/Wind-Gone/OceanBase-Contest-Miniob?style=social&label=Code+Stars)](https://github.com/Wind-Gone/OceanBase-Contest-Miniob)
+
+1. 2026 **Outstanding Student Cadre** in School of Data Science and Engineering of ECNU
+2. 2026 **National Scholarship** in School of Data Science and Engineering of ECNU
+3. 2026 Tencent Rhino Bird Elite Talent Program **Outstanding Student**
+4. 2026 **Outstanding Communist Youth League Member** in School of Data Science and Engineering of ECNU
+5. 2025 **Huaxin Scholarship** in School of Computer Science and Technology of ECNU
+6. 2025 **Outstanding Student** in School of Data Science and Engineering of ECNU
+7. 2023 [Top 100 Benchmarks & Evaluation Achievements](https://www.benchcouncil.org/bench2023/index.html) of FICC
+8. 2023 [PanGu Enterprise Second-class Scholarship](https://mp.weixin.qq.com/s/MhauFCIg94yMD_GfFSXlvg) in School of Data Science and Engineering of ECNU
+9. 2023 **Excellent Student** in ECNU DaSE Summer School (Theme: Data Systems in the Intelligent Era)
 10. 2022 [VLDB Summer School **First Prize Excellent Student & Active Participation Award**](https://github.com/Wind-Gone/VLDBSS2022-ECNU-DaSE)[![](https://img.shields.io/github/stars/Wind-Gone/VLDBSS2022-ECNU-DaSE?style=social&label=Code+Stars)](https://github.com/Wind-Gone/VLDBSS2022-ECNU-DaSE)
+<<<<<<< HEAD
 11. 2022 Yangtze River Delta Fintech Global Challenge **College Student Innovation Award**
 12. 2022 [**Outstanding Graduate** of Shanghai Province](https://www.ecnu.edu.cn/info/1094/60826.htm)
 13. 2021 **Second prize** in China College Student Computer Design Competition
@@ -65,13 +78,13 @@ I love badminton🏸, basketball🏀, calligraphy🖊, singing🎤 and piano🎹
 
 🏦 Internship
 ======
-- Tencent, Research Intern of Storage Engine Group at TEG, Rhino Bird Elite Talent Program, Shenzhen & Shanghai China (2025.09-2026.09, Mentor: Summer Wu, [Yuxing Chen](https://axingguchen.github.io/)).
+- <span class="org-logo org-logo--tencent" role="img" aria-label="Tencent"></span>Tencent, Research Intern of Storage Engine Group at TEG, Rhino Bird Elite Talent Program, Shenzhen & Shanghai China (2025.09-2026.09, Mentor: Summer Wu, [Yuxing Chen](https://axingguchen.github.io/)).
 
 <!-- 🎙 Invited Talks
 ======
 - IEEE International Conference on Data Engineering (ICDE) (Theme: Mirage: Generating Enormous Databases for Complex Workloads, [PPT](https://drive.google.com/file/d/1d6l-DYOa3F9f7QUvvktf0fxUx5zOyZHe/view?usp=sharing)) @ Utrecht Netherland, 2024 Summer. 
-- PingCAP TiDB Talent Plan Tutor (Theme: Learned-based Cardinality/Cost Estimation, [PPT](None)) @ Shanghai China, 2022 Winter.
-- Bytedance ByteHouse technical session (Theme: Query-aware Data Generation, [PPT](None)) @ Shanghai China, 2025 Summer.
+- <span class="org-logo org-logo--pingcap" role="img" aria-label="PingCAP"></span>PingCAP TiDB Talent Plan Tutor (Theme: Learned-based Cardinality/Cost Estimation, [PPT](None)) @ Shanghai China, 2022 Winter.
+- <span class="org-logo org-logo--bytedance" role="img" aria-label="ByteDance"></span>ByteDance ByteHouse technical session (Theme: Query-aware Data Generation, [PPT](None)) @ Shanghai China, 2025 Summer.
 
 📚 Teaching Experience
 ======
@@ -82,6 +95,7 @@ I love badminton🏸, basketball🏀, calligraphy🖊, singing🎤 and piano🎹
 ======
 - Program Committee Member, ACM International Conference on Web Search and Data Mining (WSDM 2027, CCF-B)
 
+<<<<<<< HEAD
 <!-- 📑 Interesting Paper Sharing
 ======
 1. Retrofitting High Availability Mechanism to Tame Hybrid Transaction/Analytical Processing. 2021 OSDI, Theme: HTAP System, [PDF](https://www.usenix.org/system/files/osdi21-shen.pdf), [PPT](https://drive.google.com/file/d/1i6pmXBc1WdhZRkaizX-6G-WOZlElf-VU/view).
@@ -97,6 +111,31 @@ I love badminton🏸, basketball🏀, calligraphy🖊, singing🎤 and piano🎹
 
 > Please note, these PowerPoints are intended solely for personal learning purposes. All papers discussed here are authored by others, not by us. If you have any detailed questions or would like to explore the research further, please refer to the original authors of the respective papers. If there are any errors or omissions, your understanding is appreciated! More papers can be found in this [repo](https://github.com/DBHammer/PaperDiscussion) [![](https://img.shields.io/github/stars/DBHammer/PaperDiscussion?style=social&label=Code+Stars)](https://github.com/DBHammer/PaperDiscussion). -->
 
+=======
+>>>>>>> refs/remotes/origin/master
 🪐 Kind Visitors
 ======
-<script type="text/javascript" id="clstr_globe" src="//clustrmaps.com/globe.js?d=R47-JnxsWBwEsNz1_n_3PPRXM8Mg83YBvPLcVitQYkk"></script>
+
+<div class="wg-visitors" id="wg-visitors">
+  <div class="wg-visitors__item">
+    <span class="wg-visitors__num" id="wg-stat-pv">—</span>
+    <span class="wg-visitors__label">Page Views</span>
+  </div>
+  <div class="wg-visitors__item">
+    <span class="wg-visitors__num" id="wg-stat-regions">—</span>
+    <span class="wg-visitors__label">Countries</span>
+  </div>
+  <div class="wg-visitors__item">
+    <span class="wg-visitors__num" id="wg-stat-page">—</span>
+    <span class="wg-visitors__label">This Page</span>
+  </div>
+</div>
+
+<div class="wg-vmap" id="wg-visitor-map" data-lang="en" data-map-src="{{ site.baseurl }}/assets/data/world.json" data-stats-src="{{ site.baseurl }}/assets/data/visits.json">
+  <div class="wg-vmap__head">
+    <span class="wg-vmap__title">Where visitors come from</span>
+    <span class="wg-vmap__meta" data-role="meta">loading…</span>
+  </div>
+  <div class="wg-vmap__canvas" data-role="chart"></div>
+  <ul class="wg-vmap__list" data-role="list"></ul>
+</div>
